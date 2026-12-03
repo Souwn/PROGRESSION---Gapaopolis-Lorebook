@@ -39,7 +39,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### GAPA
 - **Estado:** BORRADOR (el nombre puede cambiar para ajustarse mejor a las descripciones)
-- **[CANON]** La facción de Kliff también se llama GAPA, igual que el dios y la ciudad (ver [`06_mitologia.md`](06_mitologia.md)).
+- **[CANON]** La facción de Kliff también se llama GAPA, igual que la diosa primigenia y la ciudad (ver [`06_mitologia.md`](06_mitologia.md)).
 - Miembros: la colonia de Gapaopolis (ver [`01_personajes.md`](01_personajes.md)). La mayoría de sus habitantes son ateos o siguen otras religiones o ideologías culturales.
 - Ubicación: bosque denso cerca de montañas, entre dos de ellas, muy cerca de la colonia de los Ixthar (ver [`07_geografia_y_asentamiento.md`](07_geografia_y_asentamiento.md)).
 - Todo lo demás: Por definir.

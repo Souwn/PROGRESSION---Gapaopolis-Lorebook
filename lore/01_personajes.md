@@ -24,9 +24,9 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **Rol:** Líder de la colonia.
 - **[CANON]** Primer habitante de Gapaopolis (ver el orden de llegada en [`00_cronologia.md`](00_cronologia.md#orden-de-llegada-a-gapaopolis)).
 - **Oficios:** Guerrero, constructor, artesano/fabricador. Hábil en casi todo. Es el segundo mejor cocinero de la colonia, muy por detrás de Unkas.
-- **Apariencia (según Unkas, BORRADOR):** alto, fuerte, pelo dorado y larga barba. Se describe a sí mismo como paria refugiado en una cueva mohosa antes de fundar Gapaopolis; habla de un dios, GAPA.
+- **Apariencia (según Unkas, BORRADOR):** alto, fuerte, pelo dorado y larga barba. Se describe a sí mismo como paria refugiado en una cueva mohosa antes de fundar Gapaopolis; habla de una diosa, GAPA.
 - **Apellido:** Paellus.
-- **[CANON]** Kliff **funda Gapaopolis**, la ciudad de GAPA, y venera a GAPA, un dios (ver [`06_mitologia.md`](06_mitologia.md)). Su facción también se llama GAPA (nombre sujeto a cambio; ver [`02_facciones.md`](02_facciones.md)).
+- **[CANON]** Kliff **funda Gapaopolis**, la ciudad de GAPA, y venera a GAPA, una diosa primigenia (ver [`06_mitologia.md`](06_mitologia.md)). Su facción también se llama GAPA (nombre sujeto a cambio; ver [`02_facciones.md`](02_facciones.md)).
 - **[CANON]** Tarylla actúa de forma abiertamente rara, pero Kliff no tiene sospechas claras: quizá solo piensa que es una «friki indecente».
 - **[BORRADOR]** Es culto, aunque puede cometer erratas al escribir. Niega la niebla ante Tarylla. Vio en persona las abominaciones de carne del primer invierno, pero no ha visto zombis y desconoce el alcance de las anomalías. No sabe nada del pasado de Zorro.
 - Edad, motivaciones profundas, relaciones, trayectoria: Por definir.

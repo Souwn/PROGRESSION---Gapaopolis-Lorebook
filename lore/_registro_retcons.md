@@ -23,7 +23,16 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
-_Ninguno todavía._
+### RC-001 — GAPA pasa de dios a diosa primigenia
+- **Fecha de aprobación:** 2026-12-03 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»; alcance «Completo (fichas + textos de Kliff)»
+- **Qué cambia:** el género y la naturaleza de GAPA.
+- **Antes:** GAPA era «un dios relativamente nuevo en este universo».
+- **Después:** GAPA es una **diosa primigenia**, anterior al panteón conocido y olvidada; lo nuevo es su culto (Kliff), no ella.
+- **Motivo:** mejora narrativa (más profundidad para los arcos 2 a 4).
+- **Archivos afectados:** `06_mitologia.md`, `01_personajes.md`, `02_facciones.md`, `_preguntas_abiertas.md` (R8).
+- **Textos in-world reescritos:** Diario de Kliff 1 (3º de Marzimayo del 5501) y Diario de Kliff 2 (1º de Marzimayo del 5502): «Gracias a la diosa GAPA». La nota «Historia de Unkas» queda igual: ella habla de oídas.
+- **Tratamiento de lo antiguo:** corregido en el texto (sin conservar la versión masculina).
 
 ## Zonas de cambio posible (en observación, **sin aprobar**)
 

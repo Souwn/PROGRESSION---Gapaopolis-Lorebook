@@ -19,7 +19,7 @@ Diario de Kliff Paellus, año 5501.
 
 Comienzo a escribir este diario en mi segundo año en estas tierras, a lo largo del primero ocurrieron innumerables eventos y situaciones. Podríamos decir que he pasado de ser un paria sin esperanza refugiado en una cueva mohosa, a fundar mi propia... pequeña civilización. La mayor adversidad con la que hemos lidiado, ha sido el cruel invierno que pareció durar más que las otras estaciones del año juntas. Y en más de una ocasión ha estado por borra del mapa antes de que siquiera pudiéramos comenzar a escribir la historia de Gapaopolis, nuestra historia.
 
-Gracias al dios GAPA, no solo hemos sobrevivido hasta la primavera, hemos creado los cimientos de lo que será un refugio permanente con el que podremos hacer frente a lo que ose desafiarnos.
+Gracias a la diosa GAPA, no solo hemos sobrevivido hasta la primavera, hemos creado los cimientos de lo que será un refugio permanente con el que podremos hacer frente a lo que ose desafiarnos.
 
 
 **12º de Marzimayo del 5501**

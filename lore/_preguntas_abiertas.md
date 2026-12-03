@@ -30,7 +30,7 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | R5 | ¿Cuándo fue el invierno devastador? | En el 5500. | [`00_cronologia.md`](00_cronologia.md) |
 | R6 | Cabeceras de las crónicas de El Umbral | «(VDI)» es 5501; «(VCDXCV)» es 5495. | [`05_biblioteca_externa`](05_biblioteca_externa/README.md) |
 | R7 | ¿Quién ha leído la carta de Yuld? | Nadie; es material perdido. | [`04_personales`](04_personales/5501-03-01_carta_yuld_sacrificio-de-yuld.md) |
-| R8 | ¿Qué es GAPA? | Un dios que Kliff venera; Gapaopolis es la ciudad de GAPA, fundada por Kliff; la facción de Kliff también se llama GAPA. | [`06_mitologia.md`](06_mitologia.md), [`02_facciones.md`](02_facciones.md) |
+| R8 | ¿Qué es GAPA? | Una diosa primigenia que Kliff venera (retcon RC-001: antes se la entendía como un dios); Gapaopolis es la ciudad de GAPA, fundada por Kliff; la facción de Kliff también se llama GAPA. | [`06_mitologia.md`](06_mitologia.md), [`02_facciones.md`](02_facciones.md) |
 | R9 | ¿Dónde está Gapaopolis? | En bosque denso cerca de montañas, entre dos de ellas, muy cerca de la colonia de los Ixthar. | [`07_geografia_y_asentamiento.md`](07_geografia_y_asentamiento.md) |
 | R10 | ¿Cómo encaja la crónica «VDI» (5501), posterior a la colonia, con que las de El Umbral suelen ser anteriores? | Es posterior; menciona la invasión de los Ixthar, que ocurre en el 5500 y está asociada a Unkas. | [`00_cronologia.md`](00_cronologia.md), [`05_biblioteca_externa`](05_biblioteca_externa/README.md) |
 | R11 | ¿Es «Invierno del 5500» el nombre definitivo? | Sí: el invierno catastrófico previo a la historia es del 5500. | [`00_cronologia.md`](00_cronologia.md) |
