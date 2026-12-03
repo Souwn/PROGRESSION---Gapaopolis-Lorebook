@@ -16,12 +16,25 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 
 ## Kliff
 
-- **[META]** Procede de un origen desconocido. Tiene habilidades que nadie más posee: «aprendizaje rápido» en prácticamente todo y uso natural de magia (psycasts). Es técnicamente **inmortal**. Él **desconoce todo esto**.
+- **[META]** Su origen se detalla en «Origen de Kliff» (más abajo). Tiene habilidades que nadie más posee: «aprendizaje rápido» en prácticamente todo y uso natural de magia (psycasts). Es técnicamente **inmortal**. Él **desconoce todo esto**.
 - **[META]** Intenta mantener el orden y la moral. Es la clase de persona que diría «Si no lo ves, no existe»; de ahí que niegue la niebla y las anomalías.
 - **[META]** Es culto, pero puede cometer erratas al escribir. Las erratas del resto de personajes (salvo Yuld) son, probablemente, errores y no rasgo de voz.
 - **[META]** No sabe nada del pasado de Zorro y probablemente no se ha parado a pensarlo.
 - **[META]** Kliff fue «tocado por GAPA» en su viaje (el de El viaje de Kliff, donde obtiene poderes eléctricos; ver [`_futuro_wip/`](_futuro_wip/arco_5_y_la_grieta.md)). El jugador conoce ese relato; los textos archivados aún no lo cubren.
-- **[META/PENDIENTE]** Si Kliff **inventó a GAPA**: «un misterio (o quizás Kliff inventó a GAPA…)». Se deja abierto.
+- **[META]** Resuelto: Kliff **no** inventó a GAPA. Ella existe y es quien lo trae de vuelta (ver «Origen de Kliff»).
+
+### Origen de Kliff
+
+- **[META]** Kliff perteneció a una **civilización antigua**, casi tan vieja como El Imperio y más joven que los Ixthar y los elfos del bosque. Un **mal desconocido** la destruyó y murieron todos. GAPA, la diosa primigenia, **revivió a Kliff y a otros habitantes (N, por definir)** y les borró la memoria, con un único encargo grabado en la esencia: fundar una ciudad que haga frente a ese mal.
+- **[META]** Desde entonces ha vivido **vidas sucesivas**, no un bucle: funda civilizaciones, las ve caer, muere (de vejez, guerra o accidente) y GAPA lo devuelve tras un tiempo. Su nombre ha variado a lo largo de las eras; **su apellido, Paellus, no**. No hay cuenta de ciclos ni de intentos.
+- **[META]** **Amnesia parcial:** conserva oficio y habilidades (de ahí el «aprendizaje rápido» y los psycasts), el apellido, la lengua del lugar y sueños de ruinas, pero no su biografía. El «sueño divino» no es una revelación única sino lo que sueña cada vez que despierta. El mismo despertar sin dudas ni preguntas es parte del patrón: reconoce el terreno con total normalidad.
+- **[META]** **GAPA no dirige un plan maestro.** Su poder es limitado y suele bastar solo con devolverlo a la vida. Cada resurrección la debilita, y por eso el mundo la olvidó. Los hechos recientes del mundo (cosas que han hecho los elfos) han agudizado la conexión entre este mundo y el «divino», lo que ha permitido, entre otras cosas, que **El Umbral contacte con una deidad oscura**. Esa deidad se deja **sin nombre**; no usar «Umbra».
+- **[META]** El **mal antiguo** sigue **por definir**. Si hace falta una pista, el vínculo más sólido es con los Ixthar y el Enjambre de Sorne, más antiguos que su civilización.
+- **[META]** **La cueva mohosa** donde despierta es el lugar donde GAPA lo devuelve; Gapaopolis nace allí. Pueden quedar huellas de otros Kliff.
+- **[META]** **El apellido es la pista.** Los archivos imperiales registran el apellido Paellus a lo largo de los siglos: por eso El Imperio conoce a Kliff mejor de lo esperable, sin haberlo creado. **[META/PENDIENTE]** La misión de Tarylla podría ser comprobar «un nuevo Paellus»; no está cerrado.
+- **[META]** **Uso en partida:** si Kliff muere en la partida, queda explicado como una nueva resurrección de GAPA.
+- **[META]** Su **primera aparición en esta era** (principios del 5500): despierta recién revivido, casi desnudo, y no cuestiona nada. Al salvar a Unkas del oso se comunica en la lengua de ella, que en teoría no ha hablado nunca, y responde sin vacilar «Soy Kliff, y voy a fundar una civilización», antes de desplomarse por las heridas. Eso lleva a que Unkas lo cuide. Contraste con el canon en `_preguntas_abiertas.md` (pendiente 12).
+- **[META]** Cómo lo ven los demás: Unkas, como un profeta delirante que le salvó la vida; el propio Kliff, como un paria que vive en una cueva mohosa.
 
 ## Tarylla
 

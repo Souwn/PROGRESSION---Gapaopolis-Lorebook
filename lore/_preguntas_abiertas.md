@@ -18,6 +18,8 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | 9 | **Círculo de Driadea:** la crónica lo sitúa en los bosques del Este, pero en el mapa el rótulo aparece en el borde oeste. ¿Es solo la proyección del globo? | [`02_facciones.md`](02_facciones.md), [`07_geografia_y_asentamiento.md`](07_geografia_y_asentamiento.md) | PDF, mapa |
 | 10 | **WIP de Zorro (emisarios de El Umbral):** la redacción nueva no consta en el repositorio; el archivo conserva el texto literal archivado y solo enlaza el desenlace del PDF. Si hay una versión editada, pásala. | [`_futuro_wip/zorro_visita-de-emisarios.md`](_futuro_wip/zorro_visita-de-emisarios.md) | Petición del jugador |
 | 11 | **Zorro (META):** ¿se mantiene «autista, o al menos una rarita» tal como lo dijo el jugador, o prefiere otra fórmula en `_meta_autor.md`? | [`_meta_autor.md`](_meta_autor.md) | PDF |
+| 12 | **Primer encuentro Kliff–Unkas (la escena del oso):** encaja con «Historia de Unkas», pero quedan tres cabos: ¿qué lengua habla Kliff (propuesta: GAPA le da la lengua del lugar en cada resurrección)? ¿Cuándo cae la invasión Ixthar frente al 1º de Marzimayo del 5500? Y la ficha de Unkas dice «dirección opuesta a la de Gapaopolis»: ¿se reescribe? | [`_meta_autor.md`](_meta_autor.md), [`01_personajes.md`](01_personajes.md), [`00_cronologia.md`](00_cronologia.md) | Jugador |
+| 13 | **Edad aparente de Kliff** y número (N) y destino de los otros revividos. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
 
 ## Resueltas
 
@@ -78,3 +80,4 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | R53 | ¿«Tercer invierno» es Difebrero del 5502? | Se asume que sí (el 5500 fue el primero y el 5501 el segundo): ahí volverá Yuld. | [`_futuro_wip/plan_arcos.md`](_futuro_wip/plan_arcos.md) |
 | R54 | ¿Qué decía la oferta de Uxnur a Unkas? | Desconocido (Unkas quemó la carta). | [`04_personales`](04_personales/README.md) |
 | R55 | ¿Sigue en pie que Tarylla fue enviada a espiar para El Imperio? | Hoy es un «libro en blanco» sin agenda oculta (meta). La misión de espía figura en `_meta_autor.md` como pasado olvidado; pendiente de confirmar si se mantiene. | [`_meta_autor.md`](_meta_autor.md) |
+| R56 | ¿Quién es Kliff y por qué es inmortal? | Superviviente de una civilización antigua que GAPA revive tras cada muerte, con amnesia parcial (RC-002). | [`_meta_autor.md`](_meta_autor.md) |

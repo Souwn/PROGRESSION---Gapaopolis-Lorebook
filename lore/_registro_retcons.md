@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-002 — Origen de Kliff: vidas sucesivas bajo la bendición de GAPA
+- **Fecha de aprobación:** 2026-12-03 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»
+- **Qué cambia:** el origen de Kliff, hasta ahora «desconocido», y la duda META de si inventó a GAPA.
+- **Antes:** origen desconocido; `[META/PENDIENTE]` que Kliff inventara a GAPA.
+- **Después:** Kliff es un superviviente de una civilización antigua que GAPA revive tras cada muerte, con amnesia parcial, y que funda ciudades para frenar un mal antiguo (detalle en `_meta_autor.md`, «Origen de Kliff»). GAPA existe.
+- **Motivo:** mejora narrativa; da profundidad a los arcos 2 a 4 y a la prehistoria.
+- **Archivos afectados:** `_meta_autor.md`, `_preguntas_abiertas.md`.
+- **Textos in-world a revisar o reescribir:** ninguno por ahora. El origen es META y los personajes lo ignoran.
+- **Tratamiento de lo antiguo:** sustituido; la hipótesis de que Kliff inventó a GAPA queda descartada.
+
 ### RC-001 — GAPA pasa de dios a diosa primigenia
 - **Fecha de aprobación:** 2026-12-03 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»; alcance «Completo (fichas + textos de Kliff)»
