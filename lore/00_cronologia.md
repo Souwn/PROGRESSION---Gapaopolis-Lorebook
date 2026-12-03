@@ -75,7 +75,7 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 
 | # | Texto | Qué cuenta |
 |---|---|---|
-| 1 | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | Los registros más tempranos. Describe Gapaopolis como una cueva; su final se refiere al momento en que escribe. |
+| 1 | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | Los registros más tempranos. Describe Gapaopolis como una cueva; su final se refiere al momento en que escribe. Los primeros días con Kliff se amplían en un borrador aparte (aún no archivado). |
 | 2 | [Tarylla #1](04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md) | Los eventos del invierno. |
 | 3 | [Diario de Kliff](04_personales/5501-00-00_diario_kliff_secuelas-del-invierno.md), 3º–12º Marzimayo | El estado posterior al invierno. |
 | 4 | Tarylla #2 | Lo que ha hecho durante la primavera. |
@@ -113,6 +113,7 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 | 1º Marzimayo 5500 | Comienza la partida | — | Jugador (chat) | **CANON** |
 | ~1º Marzimayo 5500 | Kliff funda Gapaopolis, ciudad de GAPA (aproximadamente al inicio de la partida) | Kliff | Jugador (chat); Diario de Kliff | **CANON** el hecho y la fecha aproximada |
 | Mucho antes del 5500 | Comienzan las invasiones de los Ixthar a las montañas (mencionadas en la crónica «VDI», posterior); acaban expulsando a sus antiguos moradores, los Exiliados | Ixthar, Exiliados | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** |
+| Principios del 5500 (primeras semanas) | Unkas corre hacia una columna de humo, el oso casi la alcanza y Kliff, que sale de la nada, la rescata. Ella lo arrastra a una cueva con una hoguera y un petate; busca setas comestibles y medicinales y se queda por miedo al oso y para devolver el favor. Kliff sana de forma inusualmente rápida y se pone a trabajar (cantería, serrería, fabricación): barricada improvisada, segundo petate, hoguera reforzada, tendedero y un huerto junto a un lago cercano. No sabe cocinar ni distingue un hongo curativo de uno tóxico, y da por hecho que «Unkas se une a su refugio». | Unkas, Kliff | Jugador (chat); [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | BORRADOR |
 | 5500 | Unkas, exiliada de esas montañas (las cuevas de donde procede son las que controlan hoy los Ixthar), se separa de su pueblo, que huye en otra dirección, y se une a Kliff tras ser salvada por él | Unkas, Ixthar | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** el año |
 | Difebrero 5500 | Invierno devastador: peste, hambruna y frío; mueren animales y colonos | Colonia | Kliff, Tarylla #1, carta de Yuld; jugador | **CANON** el año |
 | Difebrero 5500 | Muere Liry, una niña, por la peste | Liry | Jugador (chat) | **CANON** la causa |

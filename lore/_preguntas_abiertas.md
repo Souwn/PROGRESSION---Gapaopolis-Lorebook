@@ -20,6 +20,7 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | 11 | **Zorro (META):** ¿se mantiene «autista, o al menos una rarita» tal como lo dijo el jugador, o prefiere otra fórmula en `_meta_autor.md`? | [`_meta_autor.md`](_meta_autor.md) | PDF |
 | 12 | **Lengua de Kliff en el primer encuentro con Unkas:** el jugador rechaza que GAPA le dé la lengua del lugar. Alternativas propuestas: (a) un efecto psíquico de Kliff que Unkas «oye» como su idioma; (b) la lengua de su civilización antigua sobrevive, algo cambiada, en el pueblo de Unkas; (c) se deja sin explicar. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
 | 13 | **Edad aparente de Kliff** y número (N) y destino de los otros revividos. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
+| 14 | **La hoguera de la cueva:** cuando Unkas llega, la cueva ya tiene una hoguera encendida y un petate. ¿Quién la encendió? Propuesta, no decidida: la prepara GAPA con cada resurrección, o quedan restos de la vida anterior de Kliff. | [`_meta_autor.md`](_meta_autor.md), [`00_cronologia.md`](00_cronologia.md) | Claude |
 
 ## Resueltas
 

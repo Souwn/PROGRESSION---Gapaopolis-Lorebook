@@ -33,6 +33,7 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 
 ## 2026-12-03
 
+- Ampliada la etapa previa a la ciudad (primeras semanas del 5500) en cronología y fichas de Kliff y Unkas, como BORRADOR según el jugador. Borrador de nota retrospectiva de Unkas aparte, en la carpeta del proyecto (sin archivar).
 - Retcon RC-003 aprobado por el jugador: las invasiones Ixthar comienzan mucho antes del 5500; la ficha de Unkas dice ahora que su pueblo huyó en otra dirección y ella se separó. La lengua de Kliff en el primer encuentro sigue abierta (pregunta 12).
 - Retcon RC-002 aprobado por el jugador: origen de Kliff en `_meta_autor.md` («Origen de Kliff»). Es META: no entra en fichas ni textos in-world. Se descarta que Kliff inventara a GAPA. Se evita llamar «Umbra» a la deidad oscura del Umbral.
 - Retcon RC-001 aprobado por el jugador: GAPA pasa de dios a **diosa primigenia** (ver `_registro_retcons.md`). Se escribe siempre «la diosa GAPA»; Gapaopolis y el nombre de la facción no cambian. Añadida la sección «Primigenios» a `06_mitologia.md`. Los ganchos propuestos (relación con el árbol de ánima, los Ixthar o la tormenta) siguen como `PROPUESTA` y no se han aplicado.
