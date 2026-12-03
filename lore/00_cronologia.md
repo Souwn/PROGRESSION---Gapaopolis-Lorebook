@@ -70,7 +70,7 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 **[CANON]** Orden en que ocurre **lo que cuentan** los textos conservados (no el orden en que se escribieron). Enlazado desde [`03_bitacoras`](03_bitacoras/README.md) y [`04_personales`](04_personales/README.md).
 
 **Excepciones:**
-- Las crónicas de El Umbral ([`05_biblioteca_externa`](05_biblioteca_externa/README.md)) suelen ser anteriores incluso a la colonia. La crónica «VDI» (5501) es posterior; menciona la invasión de los Ixthar, que ocurre en el 5500 y está asociada a Unkas.
+- Las crónicas de El Umbral ([`05_biblioteca_externa`](05_biblioteca_externa/README.md)) suelen ser anteriores incluso a la colonia. La crónica «VDI» (5501) es posterior; menciona la invasión de los Ixthar, cuyas incursiones comienzan mucho antes del 5500 y que está asociada a Unkas.
 - El diario de Kliff abarca todo el primer año; sus entradas se reparten por la lista.
 
 | # | Texto | Qué cuenta |
@@ -112,8 +112,8 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 |---|---|---|---|---|
 | 1º Marzimayo 5500 | Comienza la partida | — | Jugador (chat) | **CANON** |
 | ~1º Marzimayo 5500 | Kliff funda Gapaopolis, ciudad de GAPA (aproximadamente al inicio de la partida) | Kliff | Jugador (chat); Diario de Kliff | **CANON** el hecho y la fecha aproximada |
-| 5500 | Unkas, separada de su grupo, es salvada por Kliff y se une a él | Unkas, Kliff | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md); jugador | BORRADOR |
-| 5500 | Invasión de los Ixthar a las montañas (mencionada en la crónica «VDI», posterior); Unkas, exiliada de esas montañas (las cuevas de donde procede son las que controlan hoy los Ixthar), huye y se une a Kliff | Unkas, Ixthar | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** el año |
+| Mucho antes del 5500 | Comienzan las invasiones de los Ixthar a las montañas (mencionadas en la crónica «VDI», posterior); acaban expulsando a sus antiguos moradores, los Exiliados | Ixthar, Exiliados | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** |
+| 5500 | Unkas, exiliada de esas montañas (las cuevas de donde procede son las que controlan hoy los Ixthar), se separa de su pueblo, que huye en otra dirección, y se une a Kliff tras ser salvada por él | Unkas, Ixthar | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** el año |
 | Difebrero 5500 | Invierno devastador: peste, hambruna y frío; mueren animales y colonos | Colonia | Kliff, Tarylla #1, carta de Yuld; jugador | **CANON** el año |
 | Difebrero 5500 | Muere Liry, una niña, por la peste | Liry | Jugador (chat) | **CANON** la causa |
 | 5500 | Primera niebla (antes del invierno) y segunda niebla (en pleno invierno): aberración y esqueleto sombrío | Kliff, Tarylla, Ina, Unkas, Kaelen | [Notas de Tarylla](04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md) | BORRADOR |

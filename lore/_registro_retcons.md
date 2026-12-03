@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-003 — Las invasiones Ixthar comienzan mucho antes del 5500
+- **Fecha de aprobación:** 2026-12-03 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»
+- **Qué cambia:** la fecha de la invasión de los Ixthar a las montañas.
+- **Antes:** la invasión ocurría en el 5500 (CANON el año).
+- **Después:** las invasiones comienzan mucho antes del 5500. Unkas huye y se une a Kliff en el 5500; su pueblo huyó en otra dirección y ella se separó.
+- **Motivo:** adaptación a la escena del primer encuentro con Kliff y mejora narrativa.
+- **Archivos afectados:** `00_cronologia.md`, `01_personajes.md`, `05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md` (notas de edición), `_preguntas_abiertas.md` (R10).
+- **Textos in-world a revisar o reescribir:** ninguno; la nota de Unkas no da fecha de la invasión.
+- **Tratamiento de lo antiguo:** corregido en las fichas y en la cronología.
+
 ### RC-002 — Origen de Kliff: vidas sucesivas bajo la bendición de GAPA
 - **Fecha de aprobación:** 2026-12-03 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»

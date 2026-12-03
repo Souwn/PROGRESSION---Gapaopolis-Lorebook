@@ -40,8 +40,8 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **Oficios:** Médica principal, cocinera, consejera del grupo. Es la mejor cocinera de la colonia, con mucha diferencia.
 - **Nombre completo (BORRADOR):** Unkas «de la tormenta». Creció en refugios de cuevas; fue forzada a salir; conoció a Kliff al salvarla este de un animal salvaje. Se unió «no por las razones más humildes»: fue una huida.
 - **[CANON]** Está totalmente desconcertada ante Kliff.
-- **[CANON]** Segunda en llegar a Gapaopolis. Es una **Exiliada**: procede de las montañas que los Ixthar tomaron en la invasión del 5500 (ver [`02_facciones.md`](02_facciones.md)), y se unió a Kliff huyendo de ella. Las cuevas donde creció son las que hoy controlan los Ixthar.
-- **[BORRADOR]** Se une a Kliff en el 5500, tras separarse de su grupo y viajar en dirección opuesta a la de Gapaopolis. No recuerda con exactitud lo que vio la noche del primer invierno.
+- **[CANON]** Segunda en llegar a Gapaopolis. Es una **Exiliada**: procede de las montañas que los Ixthar tomaron tras años de invasiones (ver [`02_facciones.md`](02_facciones.md)), y se unió a Kliff huyendo de ella. Las cuevas donde creció son las que hoy controlan los Ixthar.
+- **[BORRADOR]** Se une a Kliff en el 5500, tras separarse de su pueblo, que huyó en otra dirección, y vagar sola hasta dar con él. No recuerda con exactitud lo que vio la noche del primer invierno.
 - **Datos de los textos (BORRADOR, verano del 5502):** recibió una carta de Uxnur con una oferta y la quemó. Está agotada y cada vez más recelosa de Kliff, a quien ve consumido por el poder; cree que Zhethe está sobreexigido, que Zorro fue temeraria con Krosswynd y que Tarylla holgazanea.
 - Documentos: [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md), [Unkas II](04_personales/5501-00-00_nota_unkas_unkas-ii.md), [Unkas III](04_personales/5502-02-00_nota_unkas_unkas-iii.md).
 - Edad, motivaciones profundas, relaciones, trayectoria: Por definir.
