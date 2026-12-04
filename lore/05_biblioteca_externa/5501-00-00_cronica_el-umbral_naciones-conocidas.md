@@ -35,6 +35,7 @@ Allí donde otras potencias confían en el acero, el oro o el número, El Umbral
 - **Idioma:** Lengua Corriente
 - **Comercio:** ordinario; además, conocimiento
 - **Escala militar:** baja; con el apoyo de El Bastión, media
+- **Emblema:** una corona de boj y, en su interior, una llama azul, bordadas en hilo de oro
 
 #### La Liga del Valor
 
@@ -48,6 +49,7 @@ Una potencia de mercaderes, de pujanza comercial indiscutible. Mantiene relacion
 - **Idioma:** Lengua Corriente
 - **Comercio:** ordinario; además, favores
 - **Escala militar:** baja; con mercenarios y, en ocasiones, El Bastión, media
+- **Emblema:** una balanza de platillos desiguales: uno cargado de monedas y el otro, de cadenas
 
 #### El Bastión
 

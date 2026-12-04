@@ -33,6 +33,7 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 | **El Umbral** (Este); **La Liga** (Centro; nombre completo del gremio: La Liga del Valor); **El Bastión** (Oeste) | «República del Este / Central / del Oeste» (término eliminado); «Las Tres Repúblicas» pasa a «Las Tres Potencias» en la crónica; asignación antigua (Umbral militar/Este, Bastión tecnológico/Central, Liga mercantil/Oeste) | El orden vigente es el fijado por el jugador. |
 
 ## 2026-12-04
+- Añadidos los emblemas de las tres potencias: Umbral (corona de boj con llama azul, del texto FUTURO), Bastión (torre en llamas con puño) y Liga (balanza de platillos desiguales; BORRADOR, propuesta pendiente de aprobación).
 
 - Campos nuevos en las Tres Potencias (crónica y `02_facciones.md`): lema, idioma (Lengua Corriente), comercio (ordinario, más conocimiento / favores / tributos) y escala militar. Para los demás pueblos: comercio «desconocido» y escala militar «inexistente a media».
 

@@ -69,7 +69,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Umbral
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando) ⚠️ zona de cambio posible
-- **Tipo y gobierno:** **[CANON]** Facción del Noroeste, de gobierno aristocrático: un **Alto Consejo Aristocrático**, que es **El Círculo Interior**. No tiene un líder único. **[CANON]** Lema: «Solo el conocimiento alumbra lo que la ignorancia oculta». Idioma: Lengua Corriente. Comercio: ordinario, y además conocimiento. Escala militar: baja; con el apoyo de El Bastión, media. La sociedad se divide en clases: no viven igual un aristócrata de la torre de la Aguja Solar, un residente de la ciudad y un aldeano de las afueras.
+- **Tipo y gobierno:** **[CANON]** Facción del Noroeste, de gobierno aristocrático: un **Alto Consejo Aristocrático**, que es **El Círculo Interior**. No tiene un líder único. **[CANON]** Lema: «Solo el conocimiento alumbra lo que la ignorancia oculta». Idioma: Lengua Corriente. Comercio: ordinario, y además conocimiento. Escala militar: baja; con el apoyo de El Bastión, media. Emblema: una corona de boj con una llama azul en su interior, bordadas en hilo de oro (**[FUTURO]**, ~90 %: aún no ha aparecido en escena; ver `_futuro_wip/zorro_visita-de-emisarios.md`). La sociedad se divide en clases: no viven igual un aristócrata de la torre de la Aguja Solar, un residente de la ciudad y un aldeano de las afueras.
 - **Territorio y sede:** **[CANON]** Su capital y sede principal es **La Aguja Solar**, un templo-biblioteca, en el noroeste del mapa. Tiene sedes menores repartidas por esa zona.
 - **Objetivos:** **[CANON]** Ser la primera potencia mundial, derrocando a El Imperio.
 - **Ideología:** **[CANON]** Antepone el conocimiento y los avances a todo, sin importar el precio. Recientemente ha adoptado la magia oscura.
@@ -83,7 +83,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### La Liga
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Centro, una **oligarquía** dirigida por dos líderes, **Athil** y **Galloux**. Los líderes llegan por mérito, según su código interno (por confirmar). **[CANON]** Lema: «Todo tiene un precio. Toda deuda, un dueño». Idioma: Lengua Corriente. Comercio: ordinario, y además favores. Escala militar: baja; con mercenarios y, en ocasiones, El Bastión, media. **La Liga del Valor** es el nombre completo de su gremio de comerciantes.
+- **Tipo y gobierno:** **[CANON]** Facción del Centro, una **oligarquía** dirigida por dos líderes, **Athil** y **Galloux**. Los líderes llegan por mérito, según su código interno (por confirmar). **[CANON]** Lema: «Todo tiene un precio. Toda deuda, un dueño». Idioma: Lengua Corriente. Comercio: ordinario, y además favores. Escala militar: baja; con mercenarios y, en ocasiones, El Bastión, media. Emblema: una balanza de platillos desiguales, uno cargado de monedas y el otro de cadenas (**[BORRADOR]**, propuesta nueva a la espera de tu aprobación). **La Liga del Valor** es el nombre completo de su gremio de comerciantes.
 - **Territorio y sede:** **[CANON]** Su sede principal (nombre por definir) está casi en el centro del continente. **No tiene capital.** Grandes carreteras se extienden en todas direcciones desde su sede principal (por confirmar). Tiene sedes repartidas por algunos puntos del continente, en su mayoría menores.
 - **Objetivos:** **[CANON]** Ser una gran potencia económica, si no la mayor. La mueve sobre todo la avaricia, pero mantiene un código interno.
 - **Fortalezas:** **[CANON]** Gran potencia económica y poseedora de recursos estratégicos.
@@ -98,7 +98,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Bastión
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Este, una **autocracia marcial**. **[CANON]** Lema: «Por la fuerza, el orden. Por el orden, la paz». Idioma: Lengua Corriente. Comercio: ordinario, y además tributos. Escala militar: alta.
+- **Tipo y gobierno:** **[CANON]** Facción del Este, una **autocracia marcial**. **[CANON]** Lema: «Por la fuerza, el orden. Por el orden, la paz». Idioma: Lengua Corriente. Comercio: ordinario, y además tributos. Escala militar: alta. Emblema: una torre rodeada de llamas, de la que se alza un puño cerrado.
 - **Líder:** **[CANON]** **Krastan Leonus**, líder supremo. Es un hombre alto, de pelo y barba completamente negros, que viste una armadura negra de cuerpo completo sin igual, grabada con el escudo del Bastión: una torre rodeada de llamas de la que se alza un puño cerrado. Es hábil y diestro con cualquier arma de la época, pero sobre todo fanático del mandoble.
 - **Territorio y sede:** **[CANON]** Se extiende por el este del mapa, junto a los Ixthar y bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **Ignarath**; la agrupación entera se llama El Bastión.
 - **Objetivos:** **[CANON]** Ser la superpotencia militar y establecer «el orden y la paz» según sus propios criterios. No son exactamente los buenos de la película.
