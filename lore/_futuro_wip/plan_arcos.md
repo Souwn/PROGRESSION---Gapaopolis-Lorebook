@@ -46,6 +46,7 @@ Indicado por el jugador en el chat (6 de noviembre) o ya archivado. Estado `DECI
 | **S11** | El juego decide los embarazos y los bebés; la historia los absorbe cuando toque. | Siguen `APLAZADO`. El plan no los usa, pero deja huecos para cuando entren. Ver 6.3. |
 | **S12** | El «trato con el diablo» (El Imperio): **Kliff no lo acepta; el trato se impone.** No era una negociación, era un aviso. | Aclarado en el [arco 5](#52-arco-5--la-caída-del-tablero-título-provisional). |
 | **S13** | Pendiente de archivo del chat: Kliff escribirá cada vez menos en el diario, por paranoia (por si lo espían). Tarylla mantiene que el bosque oscuro, las sombras, la niebla y los monstruos son la amenaza principal. Zorro recluta ella misma a Krosswynd «para que la ayude en el huerto», lo que causa roce con Kliff por meter gente sin su permiso, aunque al final lo acepta. Unkas empieza a conspirar. Zhethe sigue con su labor y hace sonar la alarma ante una incursión de asaltantes. Yuld vuelve a visitar en el tercer invierno (Difebrero del 5502) y rechaza volver. | Son la espina dorsal del arco 3. |
+| **S14** | **La prisionera del segundo capítulo será Ina, no Unkas.** Motivos del jugador: encaja mejor con la personalidad de «abuela» de Ina, y con la gran indiferencia de Zhethe ante la prisionera, que no cuadra si fuera Unkas (con quien se besa en el Templo y con quien espera un hijo en la partida). | Donde el plan o los textos futuros hablen de Unkas prisionera, léase Ina. Quién la apresa, dónde y por qué: por definir. Unkas III ya muestra a Unkas hablando con Ina. |
 
 ---
 
