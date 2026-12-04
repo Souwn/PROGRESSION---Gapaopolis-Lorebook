@@ -20,7 +20,6 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | 11 | **Zorro (META):** ¿se mantiene «autista, o al menos una rarita» tal como lo dijo el jugador, o prefiere otra fórmula en `_meta_autor.md`? | [`_meta_autor.md`](_meta_autor.md) | PDF |
 | 12 | **Lengua de Kliff en el primer encuentro con Unkas:** el jugador rechaza que GAPA le dé la lengua del lugar. Alternativas propuestas: (a) un efecto psíquico de Kliff que Unkas «oye» como su idioma; (b) la lengua de su civilización antigua sobrevive, algo cambiada, en el pueblo de Unkas; (c) se deja sin explicar. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
 | 13 | **Edad aparente de Kliff** y número (N) y destino de los otros revividos. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
-| 14 | **La hoguera de la cueva:** cuando Unkas llega, la cueva ya tiene una hoguera encendida y un petate. ¿Quién la encendió? Propuesta, no decidida: la prepara GAPA con cada resurrección, o quedan restos de la vida anterior de Kliff. | [`_meta_autor.md`](_meta_autor.md), [`00_cronologia.md`](00_cronologia.md) | Claude |
 
 ## Resueltas
 
@@ -82,3 +81,4 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | R54 | ¿Qué decía la oferta de Uxnur a Unkas? | Desconocido (Unkas quemó la carta). | [`04_personales`](04_personales/README.md) |
 | R55 | ¿Sigue en pie que Tarylla fue enviada a espiar para El Imperio? | Hoy es un «libro en blanco» sin agenda oculta (meta). La misión de espía figura en `_meta_autor.md` como pasado olvidado; pendiente de confirmar si se mantiene. | [`_meta_autor.md`](_meta_autor.md) |
 | R56 | ¿Quién es Kliff y por qué es inmortal? | Superviviente de una civilización antigua que GAPA revive tras cada muerte, con amnesia parcial (RC-002). | [`_meta_autor.md`](_meta_autor.md) |
+| R57 | ¿Quién encendió la hoguera y puso el petate en la cueva a la que Unkas arrastra a Kliff? | Kliff los hizo él mismo; no hay misticismo detrás. | [`_meta_autor.md`](_meta_autor.md), [`00_cronologia.md`](00_cronologia.md) |
