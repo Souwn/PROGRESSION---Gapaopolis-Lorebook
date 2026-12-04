@@ -49,7 +49,7 @@ Una potencia de mercaderes, de pujanza comercial indiscutible. Mantiene relacion
 - **Idioma:** Lengua Corriente
 - **Comercio:** ordinario; además, favores
 - **Escala militar:** baja; con mercenarios y, en ocasiones, El Bastión, media
-- **Emblema:** una balanza de platillos desiguales: uno cargado de monedas y el otro, de cadenas
+- **Emblema:** dos copas: una de oro, engastada de rubíes y finamente grabada, colmada de vino tinto; la otra, de esmeralda pulida, con un único y gran zafiro, ceñida por una cadena de oro
 
 #### El Bastión
 
