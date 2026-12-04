@@ -33,6 +33,7 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 | **El Umbral** (Este); **La Liga** (Centro; nombre completo del gremio: La Liga del Valor); **El Bastión** (Oeste) | «República del Este / Central / del Oeste» (término eliminado); «Las Tres Repúblicas» pasa a «Las Tres Potencias» en la crónica; asignación antigua (Umbral militar/Este, Bastión tecnológico/Central, Liga mercantil/Oeste) | El orden vigente es el fijado por el jugador. |
 
 ## 2026-12-04
+- Reescrito Unkas III (segunda versión del jugador): nuevos hechos (Zhethe sin guardias, «cuota» de cosechas, castigo simbólico, sospecha sobre la caja que enfría, charla con Ina) y marcados en las notas de edición; sincronizadas la ficha de Unkas y `_meta_autor.md`.
 - Emblema de La Liga: la copa de oro representa a Galloux y la de esmeralda a Athil (CANON, 02_facciones.md). La crónica no lo menciona.
 - Emblema de La Liga sustituido: la balanza (propuesta descartada) pasa a ser dos copas, una de oro con rubíes y vino tinto y otra de esmeralda con zafiro y cadena de oro, según diseño del jugador. Significado de cada copa por definir.
 - Añadidos los emblemas de las tres potencias: Umbral (corona de boj con llama azul, del texto FUTURO), Bastión (torre en llamas con puño) y Liga (balanza de platillos desiguales; BORRADOR, propuesta pendiente de aprobación).

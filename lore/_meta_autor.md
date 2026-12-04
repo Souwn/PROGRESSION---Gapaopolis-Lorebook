@@ -70,7 +70,7 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 ## Unkas (verano del 5502)
 
 - **[META]** Unkas recibió una carta de **Uxnur**, líder actual de Los Exiliados, con una oferta; la quemó. El contenido de la carta es desconocido incluso para el autor por ahora. Es un guiño intencionado al paralelo con la carta perdida de Yuld.
-- **[META]** En «Unkas III» proyecta su visión: atribuye el miedo de Zhethe al sobreesfuerzo que le exige Kliff (Zhethe no miente); cree que Zorro fue temeraria e ignora que Kliff evaluó a Krosswynd; descarga su ira contra Tarylla creyendo que holgazanea (los hongos son solo la excusa de Tarylla, que no tiene relación con ellos; Unkas lo ignora); no tiene quejas contra Ina; sabe poco de las anomalías.
+- **[META]** En «Unkas III» proyecta su visión: atribuye el miedo de Zhethe al sobreesfuerzo que le exige Kliff (Zhethe no miente); cree que Zorro fue temeraria e ignora que Kliff evaluó a Krosswynd; descarga su ira contra Tarylla creyendo que holgazanea (los hongos son solo la excusa de Tarylla, que no tiene relación con ellos; Unkas lo ignora), pero acierta al dudar de que un hongo enfríe nada: como Exiliada, entiende de hongos y detecta que miente; no tiene quejas contra Ina; sabe poco de las anomalías.
 - **[META]** Las líneas en las que Unkas dice que debería quemar la nota («Meta») no las deja por escrito: no dejaría pruebas de haber destruido pruebas.
 
 ## Yuld
