@@ -23,9 +23,9 @@ Entre las potencias existentes impera una jerarquía manifiesta, aunque no exent
 
 Entre los dominios conocidos destacan tres potencias vanguardistas, protagonistas de buena parte de los asuntos políticos y militares del mundo.
 
-- **El Umbral**, en el Noroeste, sobresale por su potencia tecnológica y sus indagaciones en la magia. **Capital:** La Aguja Solar. **Gobierno:** el Alto Consejo Aristocrático, que es El Círculo Interior.
-- **La Liga del Valor**, en el Centro, sobresale por su pujanza comercial y mercantil. **Capital:** ninguna. **Líderes:** Athil «El Generoso» y Galloux. **Gobierno:** oligarquía.
-- **El Bastión**, en el Este, sobresale por su poderío militar y su maquinaria. **Capital:** Ignarath. **Líder:** Krastan Leonus. **Gobierno:** autocracia marcial.
+- **El Umbral**, en el Noroeste, es la facción de este cronista. Aristocrática y celosa de su saber, antepone el conocimiento y los avances a todo lo demás, y sobresale por su potencia tecnológica y sus indagaciones en la magia. **Capital:** La Aguja Solar. **Gobierno:** el Alto Consejo Aristocrático, que es El Círculo Interior.
+- **La Liga del Valor**, en el Centro, sobresale por su pujanza comercial y mercantil. Mantiene relaciones comerciales con las demás potencias y provee, en gran magnitud, de recursos exóticos o necesarios, también a El Umbral. **Capital:** ninguna. **Líderes:** Athil «El Generoso» y Galloux. **Gobierno:** oligarquía.
+- **El Bastión**, en el Este, sobresale por su poderío militar y su maquinaria. Ejerce de fuerza protectora a lo largo de la región, a cambio de tributos. Los de El Umbral se pagan con eruditos que aportan a su desarrollo tecnológico militar y armamentístico. **Capital:** Ignarath. **Líder:** Krastan Leonus. **Gobierno:** autocracia marcial.
 
 Sus relaciones oscilan entre la cooperación y la rivalidad. Unidas cuando la conveniencia así lo exige, no vacilan en disputar influencia y supremacía, pudiendo recurrir al sabotaje cuando sus intereses divergen. Su concordia, por tanto, no nace de una lealtad inquebrantable, sino de un equilibrio de intereses siempre susceptible de quebranto.
 
@@ -37,11 +37,11 @@ Las Tres Potencias encarnan la pugna visible por la preeminencia.
 
 **2. Los Exiliados.** En el centro, antes conocidos como la Tribu de las Colinas, fueron los antiguos habitantes de las colinas. Se los tiene por temerosos del mundo exterior, versados en fungología y poco fiables. Recientemente fueron expulsados de su hogar y sobreviven en campos fúngicos, testimonio vivo de la fragilidad de todo dominio territorial. *Capital:* ninguna. *Líder:* varios. *Idioma:* la Lengua Corriente y el katanis.
 
-**3. El Clan Cuervo Negro.** Son extranjeros procedentes de un lugar desconocido, al otro lado del inmenso océano. Sumamente hostiles y salvajes, solo El Bastión los mantiene a raya. Se han asentado en la hoy llamada Isla del Cuervo y se expanden por la costa suroeste, con incursiones de saqueo que amenazan la seguridad de los asentamientos a su alcance. *Capital:* desconocida. *Líder:* desconocido. *Idioma:* lengua desconocida.
+**3. El Clan Cuervo Negro.** Son extranjeros procedentes de un lugar desconocido, al otro lado del inmenso océano. Sumamente hostiles y salvajes, una avanzada de El Bastión los mantiene a raya para evitar que se propaguen por la región. Se han asentado en la hoy llamada Isla del Cuervo y se expanden por la costa suroeste, con incursiones de saqueo que amenazan la seguridad de los asentamientos a su alcance. *Capital:* desconocida. *Líder:* desconocido. *Idioma:* lengua desconocida.
 
 **4. Los Ixthar.** Recientemente reconocidos como especie inteligente, a partir de una casta humanoide, son insectos y se comportan como tales: infestan, consumen y destruyen. Al este, El Bastión intenta mantenerlos a raya sin lograr eliminarlos. Se han estado expandiendo y han tomado las colinas. Se desconoce si poseen algún sentido regional o jerárquico, o algún lenguaje, aunque se han hallado grabados en piedra obra suya. Aún se valora si deben figurar en esta crónica.
 
-**5. Los faunos.** Según rumores y relatos de exploradores, una tribu de hombres cabra habita los inexplorados bosques del oeste, y algunos los llaman el Círculo de Driadea. Se carece de información sobre esta raza y su organización, pero se sabe que son inteligentes y capaces de comunicarse entre ellos.
+**5. Los faunos.** Según rumores y relatos de exploradores, una tribu de hombres cabra habita los inexplorados bosques del oeste. Se carece de información sobre esta raza y su organización, pero se sabe que son inteligentes y capaces de comunicarse entre ellos.
 
 ### III. Los Señores en las Sombras: la potestad velada
 

@@ -34,6 +34,8 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 
 ## 2026-12-04
 
+- Crónica de las naciones: se quita el nombre «Círculo de Driadea» (queda como META en la ficha); una avanzada de El Bastión contiene a Cuervo Negro; el cronista dice que El Umbral es su facción; La Liga comercia y provee recursos; El Bastión protege a cambio de tributos (eruditos, en el caso del Umbral). Reflejado en `02_facciones.md`.
+
 - Crónica de las naciones conocidas reordenada y reescrita según el jugador: Tres Potencias, pueblos (Primeros Hombres, Exiliados, Cuervo Negro, Ixthar, faunos), Los Señores en las Sombras como sección confidencial y consideraciones finales. Retcon RC-006 con la nueva orientación de las facciones.
 
 - Retcon RC-005: tabla de las Tres Potencias en `02_facciones.md` (capitales, líderes y gobiernos). Se corrigen los nombres «Athilus» y «Gallous» a los canónicos **Athil** y **Galloux**.
