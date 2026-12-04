@@ -31,6 +31,10 @@ Allí donde otras potencias confían en el acero, el oro o el número, El Umbral
 - **Capital:** La Aguja Solar
 - **Gobierno:** Alto Consejo Aristocrático
 - **Dirige:** El Círculo Interior
+- **Lema:** «Solo el conocimiento alumbra lo que la ignorancia oculta»
+- **Idioma:** Lengua Corriente
+- **Comercio:** ordinario; además, conocimiento
+- **Escala militar:** baja; con el apoyo de El Bastión, media
 
 #### La Liga del Valor
 
@@ -40,6 +44,10 @@ Una potencia de mercaderes, de pujanza comercial indiscutible. Mantiene relacion
 - **Capital:** ninguna
 - **Gobierno:** Oligarquía
 - **Líderes:** Athil «El Generoso» y Galloux
+- **Lema:** «Todo tiene un precio. Toda deuda, un dueño»
+- **Idioma:** Lengua Corriente
+- **Comercio:** ordinario; además, favores
+- **Escala militar:** baja; con mercenarios y, en ocasiones, El Bastión, media
 
 #### El Bastión
 
@@ -49,6 +57,10 @@ Una potencia de armas y maquinaria. Ejerce de fuerza protectora a lo largo de la
 - **Capital:** Ignarath
 - **Gobierno:** Autocracia marcial
 - **Líder:** Krastan Leonus
+- **Lema:** «Por la fuerza, el orden. Por el orden, la paz»
+- **Idioma:** Lengua Corriente
+- **Comercio:** ordinario; además, tributos
+- **Escala militar:** alta
 - **Emblema:** una torre rodeada de llamas, de la que se alza un puño cerrado
 
 Sus relaciones oscilan entre la cooperación y la rivalidad. Unidas cuando la conveniencia así lo exige, no vacilan en disputar influencia y supremacía, pudiendo recurrir al sabotaje cuando sus intereses divergen. Su concordia, por tanto, no nace de una lealtad inquebrantable, sino de un equilibrio de intereses siempre susceptible de quebranto.
@@ -65,6 +77,8 @@ Una sociedad precaria de neandertales, de escaso entendimiento, cuya torpeza ape
 - **Capital:** desconocida
 - **Líder:** desconocido
 - **Idioma:** varias lenguas desconocidas
+- **Comercio:** desconocido
+- **Escala militar:** inexistente a media
 
 #### 2. Los Exiliados
 
@@ -74,6 +88,8 @@ Antes conocidos como la Tribu de las Colinas, fueron los antiguos habitantes de 
 - **Capital:** ninguna
 - **Líder:** varios
 - **Idioma:** Lengua Corriente y katanis
+- **Comercio:** desconocido
+- **Escala militar:** inexistente a media
 
 #### 3. El Clan Cuervo Negro
 
@@ -83,6 +99,8 @@ Extranjeros procedentes de un lugar desconocido, al otro lado del inmenso océan
 - **Capital:** desconocida
 - **Líder:** desconocido
 - **Idioma:** lengua desconocida
+- **Comercio:** desconocido
+- **Escala militar:** inexistente a media
 
 #### 4. Los Ixthar
 
@@ -90,12 +108,16 @@ Recientemente reconocidos como especie inteligente, a partir de una casta humano
 
 - **Zona:** Este (han tomado las colinas)
 - **Idioma:** se desconoce si poseen alguno
+- **Comercio:** desconocido
+- **Escala militar:** inexistente a media
 
 #### 5. Los faunos
 
 Según rumores y relatos de exploradores, una tribu de hombres cabra habita los inexplorados bosques del oeste. Se carece de información sobre esta raza y su organización, pero se sabe que son inteligentes y capaces de comunicarse entre ellos.
 
 - **Zona:** Oeste
+- **Comercio:** desconocido
+- **Escala militar:** inexistente a media
 
 ### III. Los Señores en las Sombras: la potestad velada
 
