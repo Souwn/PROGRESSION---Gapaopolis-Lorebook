@@ -29,7 +29,7 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 - **Qué cambia:** la capital de El Bastión y su liderazgo.
 - **Antes:** la capital era «El Bastión», que daba nombre a toda la agrupación; el líder estaba por definir.
 - **Después:** la capital es **Ignarath**; la agrupación se llama El Bastión; el líder supremo es **Krastan Leonus**.
-- **Motivo:** mejora narrativa (motivo de la alianza con El Umbral).
+- **Motivo:** mejora narrativa. El nombre nuevo cuadra con el futuro de la facción en la siguiente era (confirmado por el jugador el 2026-12-04).
 - **Archivos afectados:** `02_facciones.md`, `01_personajes.md`, `_meta_autor.md`, `_futuro_wip/arco_5_y_la_grieta.md`.
 - **Textos in-world a revisar o reescribir:** ninguno.
 - **Tratamiento de lo antiguo:** corregido en la ficha.

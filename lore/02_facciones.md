@@ -46,7 +46,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Imperio
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Nombre:** **[CANON]** Oficialmente se llama **El Imperio**. Las otras facciones que saben de su existencia (¿solo El Umbral?) lo conocen como **«Los señores en las sombras»**.
+- **Nombre:** **[CANON]** Oficialmente se llama **El Imperio**. **El Umbral** los llama **«Los señores en las sombras»**, un nombre falso nacido de su desconocimiento (como los soldados de X-COM ponen apodos a los alienígenas). El Imperio no se reconoce con ese nombre.
 - **Tipo y gobierno:** **[CANON]** Un imperio de base monárquica; su líder máximo es **El Emperador**. Sus creencias: Por definir.
 - **Territorio y sede:** **[CANON]** Tiene ciudades por todo el planeta y controla múltiples territorios. Su capital (nombre por definir) está al sur del Bosque oscuro y de Gapaopolis.
 - **Objetivos:** **[CANON]** Son la élite de la élite: mantienen el control del mundo.

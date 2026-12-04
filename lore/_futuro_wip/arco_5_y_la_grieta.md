@@ -63,6 +63,8 @@ Explica la traición. **Dirección prevista, no ocurrida.**
 - La visión termina. Krastan, exaltado y confuso, se toma el cuello y agarra de la túnica al **oráculo de El Umbral** para exigirle qué ha sido eso y quiénes eran esos soldados.
 - El oráculo responde: «Una visión de un futuro no muy lejano. Ellos son los señores en la sombra. Juegan con el destino de este mundo y manipulan todo a su antojo desde las sombras. Y ellos ya sabrán que los hemos descubierto, a ellos y a sus oscuros planes: acabar con nuestros dominios y destruir el mundo que hemos forjado. Tenemos que detenerlos, pero nosotros no podemos.»
 
+**Conversación posterior (futura, cercana a la visión).** El Umbral comparte con El Bastión sus **sospechas, no corroboradas en absoluto**, de que «los señores en las sombras» provocaron el despertar de los Ixthar y son, por tanto, responsables de las tragedias que vinieron después. Eso acerca a El Bastión al bando de El Umbral. También le advierte de que los señores, con raíces en todos los rincones del mundo conocido, intentarán poner a otros, incluso a facciones enteras, en su contra. Krastan responde con gravedad: «La paz siempre ha requerido sacrificios. Podemos repoblar un mundo si muchos caen, pero no podemos reparar el mundo si permitimos que lo destruyan.»
+
 ## 4. Arco 6 en adelante
 
 - **Salto de un par de años.**
