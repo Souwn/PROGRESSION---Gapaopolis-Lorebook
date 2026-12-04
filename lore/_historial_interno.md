@@ -34,6 +34,8 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 
 ## 2026-12-04
 
+- Crónica «(VDI) EU CLXX»: la sección I pasa a llamarse «Los Señores en las Sombras» con el texto revisado por el jugador (sin títulos reales ni voto de silencio); ajustadas las otras menciones del Imperio en la misma crónica y la ficha del Imperio en `02_facciones.md`. La crónica secreta de 5495 sigue diciendo «el Imperio» (pregunta 15).
+
 - Ajustes del jugador: las anomalías del juego se limitan a no-muertos y criaturas míticas (`08_bestiario.md`; el Ferroespanto queda descartado); «Los señores en las sombras» es un falso nombre que solo usa El Umbral para El Imperio (`02_facciones.md`, `_meta_autor.md`); Krastan Leonus lidera El Bastión y su capital es Ignarath (RC-004); la visión de Krastan, en `_futuro_wip/arco_5_y_la_grieta.md`. Primer invierno y secreto de los no-muertos: principio en META y textos en revisión (preguntas 14 y 15).
 - Pregunta 14 anterior resuelta como R57.
 - Posibilidad anotada: la entidad oscura podría manipular parcialmente a El Umbral eligiendo qué verdad revelar (no cerrada; `_futuro_wip/arco_5_y_la_grieta.md`).

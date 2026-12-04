@@ -7,8 +7,8 @@ fecha_inworld: 5501-00-00   # cabecera «(VDI)» = 5501
 periodo: presente
 lugar: Por definir
 estado_canon: BORRADOR
-conocimiento_del_narrador: Crónica de origen externo (referencia «EU CLXX», clasificada por el jugador bajo «El Umbral»). Describe el orden del mundo en la «Edad Clásica». Punto de vista de El Umbral: puede estar sesgado.
-referencias: [El Imperio, El Umbral, El Bastión, La Liga, Driadea, Ixthar, Exiliados, Primeros Hombres, Cuervo Negro]
+conocimiento_del_narrador: Crónica de origen externo (referencia «EU CLXX», clasificada por el jugador bajo «El Umbral»). Describe el orden del mundo en la «Edad Clásica». Punto de vista de El Umbral: puede estar sesgado. No conoce el nombre de la facción que domina el mundo y la llama «Los Señores en las Sombras».
+referencias: [Los Señores en las Sombras, El Umbral, El Bastión, La Liga, Driadea, Ixthar, Exiliados, Primeros Hombres, Cuervo Negro]
 ---
 
 # (VDI) EU CLXX - Crónica de las naciones conocidas (Edad Clásica)
@@ -19,25 +19,23 @@ El mundo conocido se halla dividido entre imperios, potencias, tribus y civiliza
 
 Entre las potencias existentes impera una jerarquía manifiesta, aunque no exenta de incertidumbres.
 
-### I. El Imperio: la potestad velada
+### I. Los Señores en las Sombras: la potestad velada
 
-Por encima de toda nación conocida se alza el Imperio, la facción más avanzada en cuantos ámbitos cabe considerar y, según los testimonios disponibles, capaz de aniquilar a cualquier adversario. Su presencia se hace patente mediante campañas militares de extraordinaria magnitud, mas se ignoran la ubicación de sus dominios y los verdaderos designios que rigen su conducta.
+*A falta de su nombre oficial, los llamamos «Los Señores en las Sombras».*
 
-Se conocen ciertos casos en los que ha otorgado los denominados «títulos reales», distinciones que parecen responder a una jerarquía interna de naturaleza desconocida. Sus atribuciones, privilegios y significado permanecen fuera del alcance de la investigación.
+Por encima de toda nación conocida se alzan **Los Señores en las Sombras**, hasta donde sabemos la facción más avanzada en cuantos ámbitos cabe considerar y, según los testimonios disponibles, capaz de aniquilar a cualquier adversario. Su presencia no se hace patente mediante campañas militares de extraordinaria magnitud, sino que actúan con discreción pero con firmeza, moviendo los hilos invisibles que guían el rumbo de este mundo. Se ignoran la ubicación de sus dominios y los verdaderos designios que rigen su conducta, pero si algo está claro es que una facción con su poder no puede representar más que una amenaza para el orden natural de este mundo.
 
-Aún más severo es el hermetismo que rodea a sus emisarios. Quienes han tratado con ellos quedan sujetos a un voto de silencio cuya transgresión ha acarreado, en los casos conocidos, el exterminio de los infractores. Tal circunstancia ha sumido los asuntos imperiales en una oscuridad casi absoluta.
-
-Así pues, el Imperio ejerce una supremacía incontestable, pero incomprendida: se conocen sus medios, se ignoran sus fines y apenas se vislumbra la estructura que sustenta su poder.
+Así pues, Los Señores en las Sombras ejercen una supremacía incontestable, pero incomprendida: se ignoran sus medios, sus fines y apenas se vislumbra la estructura que sustenta su poder.
 
 ### II. Las Tres Potencias: la concordia interesada
 
-Bajo la preeminencia imperial destacan tres potencias vanguardistas, protagonistas de buena parte de los asuntos políticos y militares del mundo.
+Bajo su preeminencia destacan tres potencias vanguardistas, protagonistas de buena parte de los asuntos políticos y militares del mundo.
 
 En el Este, el Umbral, sobresale por su potencia tecnológica y sus indagaciones en la magia; en el Centro, la Liga del Valor, por su pujanza comercial y mercantil; y en el Oeste, el Bastión, por su poderío militar y su maquinaria.
 
 Sus relaciones oscilan entre la cooperación y la rivalidad. Unidas cuando la conveniencia así lo exige, no vacilan en disputar influencia y supremacía, pudiendo recurrir al sabotaje cuando sus intereses divergen. Su concordia, por tanto, no nace de una lealtad inquebrantable, sino de un equilibrio de intereses siempre susceptible de quebranto.
 
-Si el Imperio representa el poder inaccesible, las Tres Potencias encarnan la pugna visible por la preeminencia.
+Si Los Señores en las Sombras representan el poder inaccesible, las Tres Potencias encarnan la pugna visible por la preeminencia.
 
 ### III. Los pueblos y los dominios regionales
 
@@ -51,7 +49,7 @@ Desde tierras lejanas irrumpe Cuervo Negro, una tribu salvaje cuyas incursiones 
 
 ### IV. Consideraciones sobre el orden presente
 
-El equilibrio del mundo dista de ser inmutable. El Imperio domina desde el misterio; las Tres Potencias se disputan la influencia; los Ixthar conservan las montañas conquistadas y los Exiliados sobreviven lejos de ellas. Driadea preserva sus bosques, los Primeros Hombres resisten el paso de los siglos y Cuervo Negro perpetúa la amenaza de sus incursiones.
+El equilibrio del mundo dista de ser inmutable. Los Señores en las Sombras dominan desde el misterio; las Tres Potencias se disputan la influencia; los Ixthar conservan las montañas conquistadas y los Exiliados sobreviven lejos de ellas. Driadea preserva sus bosques, los Primeros Hombres resisten el paso de los siglos y Cuervo Negro perpetúa la amenaza de sus incursiones.
 
 Mas ningún mapa comprende la totalidad de las tierras, ni ningún cronista puede dar por concluido el inventario de sus pueblos. Nuevas potencias podrían aguardar más allá de las fronteras conocidas, y los equilibrios presentes quebrarse ante circunstancias todavía imprevisibles.
 
@@ -59,6 +57,6 @@ Conviene recordar, por tanto, que la fuerza puede imponer obediencia, pero no ga
 
 ---
 **Notas de edición (fuera del mundo):**
-- Fuente de los hechos: texto aportado por el jugador (literal).
+- Fuente de los hechos: texto aportado por el jugador (literal); sección I revisada por él el 4 de diciembre.
 - Fecha: la cabecera «(VDI)» se lee como 5501 (numeración romana con millar). Es posterior a la fundación de la colonia.
 - Las invasiones de los Ixthar que menciona comienzan mucho antes del 5500; Unkas las sufrió y huyó de ellas en el 5500 (jugador).

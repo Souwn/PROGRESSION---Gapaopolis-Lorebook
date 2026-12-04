@@ -55,7 +55,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 - **Nivel tecnológico actual:** **[CANON]** Medieval.
 - **Enemigos directos actuales:** **[CANON]** Clan Raíz Profunda (elfos) y El Umbral.
 - **Qué sabe de Gapaopolis:** **[CANON]** Tiene plena conciencia de su existencia.
-- **Qué sabe el mundo de ella:** **[CANON]** Las otras tres grandes facciones (El Umbral, La Liga y El Bastión) apenas la conocen. Según la crónica de El Umbral (BORRADOR): concede «títulos reales», sus emisarios guardan voto de silencio y realiza cruzadas contra las artes místicas.
+- **Qué sabe el mundo de ella:** **[CANON]** Las otras tres grandes facciones (El Umbral, La Liga y El Bastión) apenas la conocen. Según la crónica de El Umbral (BORRADOR), que no conoce su nombre y la llama «Los Señores en las Sombras»: es la facción más avanzada y capaz de aniquilar a cualquier adversario, y actúa con discreción moviendo los hilos del mundo. Se ignoran sus dominios, sus medios y sus designios, y El Umbral la considera una amenaza para el orden natural. Realiza cruzadas contra las artes místicas (crónica secreta de 5495).
 - Vínculo conocido: el trasfondo de [Tarylla](01_personajes.md#tarylla) está ligado a El Imperio (a detallar; zona de cambio posible).
 - Estructura interna, relaciones y recursos: Por definir.
 
