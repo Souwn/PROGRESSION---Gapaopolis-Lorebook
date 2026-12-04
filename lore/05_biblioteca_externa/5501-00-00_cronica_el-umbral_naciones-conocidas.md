@@ -23,7 +23,7 @@ Entre las potencias existentes impera una jerarquía manifiesta, aunque no exent
 
 Entre los dominios conocidos destacan tres potencias vanguardistas, protagonistas de buena parte de los asuntos políticos y militares del mundo.
 
-- **El Umbral**, en el Noroeste, es la facción de este cronista. Aristocrática y celosa de su saber, antepone el conocimiento y los avances a todo lo demás, y sobresale por su potencia tecnológica y sus indagaciones en la magia. **Capital:** La Aguja Solar. **Gobierno:** el Alto Consejo Aristocrático, que es El Círculo Interior.
+- **El Umbral**, en el Noroeste, aristocracia celosa de su saber que antepone el conocimiento y los avances a todo lo demás, sobresale por su potencia tecnológica y sus indagaciones en la magia. **Capital:** La Aguja Solar. **Gobierno:** el Alto Consejo Aristocrático, que es El Círculo Interior.
 - **La Liga del Valor**, en el Centro, sobresale por su pujanza comercial y mercantil. Mantiene relaciones comerciales con las demás potencias y provee, en gran magnitud, de recursos exóticos o necesarios, también a El Umbral. **Capital:** ninguna. **Líderes:** Athil «El Generoso» y Galloux. **Gobierno:** oligarquía.
 - **El Bastión**, en el Este, sobresale por su poderío militar y su maquinaria. Ejerce de fuerza protectora a lo largo de la región, a cambio de tributos. Los de El Umbral se pagan con eruditos que aportan a su desarrollo tecnológico militar y armamentístico. **Capital:** Ignarath. **Líder:** Krastan Leonus. **Gobierno:** autocracia marcial.
 
