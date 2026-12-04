@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-005 — Capitales y gobiernos de las Tres Potencias
+- **Fecha de aprobación:** 2026-12-04 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»
+- **Qué cambia:** el gobierno y la capital de las tres potencias.
+- **Antes:** La Liga era una «meritocracia» con capital sin nombre; El Bastión, una «monarquía»; la capital de El Umbral estaba por definir y La Aguja Solar era un templo-biblioteca en ella.
+- **Después:** El Umbral: Alto Consejo Aristocrático (El Círculo Interior), capital La Aguja Solar. La Liga: oligarquía de dos líderes (Athil y Galloux), sin capital. El Bastión: autocracia marcial (Krastan Leonus), capital Ignarath.
+- **Motivo:** mejora narrativa.
+- **Archivos afectados:** `02_facciones.md`.
+- **Textos in-world a revisar o reescribir:** ninguno por ahora.
+- **Tratamiento de lo antiguo:** corregido en las fichas.
+
 ### RC-004 — Capital y líder de El Bastión
 - **Fecha de aprobación:** 2026-12-04 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»

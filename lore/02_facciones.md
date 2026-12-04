@@ -19,6 +19,14 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ---
 
+## Las Tres Potencias (resumen)
+
+| Potencia | Zona | Capital | Líderes | Gobierno |
+|---|---|---|---|---|
+| El Umbral | Este | La Aguja Solar | El Círculo Interior | Alto Consejo Aristocrático |
+| La Liga del Valor | Centro | No tiene | Athil «El Generoso» y Galloux | Oligarquía |
+| El Bastión | Oeste | Ignarath | Krastan Leonus | Autocracia marcial |
+
 ## Plantilla de facción
 
 ```markdown
@@ -61,8 +69,8 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Umbral
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando) ⚠️ zona de cambio posible
-- **Tipo y gobierno:** **[CANON]** Facción del Este, de gobierno aristocrático. La facción la dirige El Umbral; su líder está por definir. La sociedad se divide en clases: no viven igual un aristócrata de la Aguja Solar, un residente de la capital y un aldeano de las afueras.
-- **Territorio y sede:** **[CANON]** Su sede principal es **La Aguja Solar**, un templo-biblioteca en su capital (nombre por definir), al este de las montañas nevadas del norte. Se concentra sobre todo en el este del norte y, en parte, también por el este (no del todo al este). Tiene sedes menores repartidas por el este.
+- **Tipo y gobierno:** **[CANON]** Facción del Este, de gobierno aristocrático: un **Alto Consejo Aristocrático**, que es **El Círculo Interior**. No tiene un líder único. La sociedad se divide en clases: no viven igual un aristócrata de la torre de la Aguja Solar, un residente de la ciudad y un aldeano de las afueras.
+- **Territorio y sede:** **[CANON]** Su capital y sede principal es **La Aguja Solar**, un templo-biblioteca, al este de las montañas nevadas del norte. Se concentra sobre todo en el este del norte y, en parte, también por el este (no del todo al este). Tiene sedes menores repartidas por el este.
 - **Objetivos:** **[CANON]** Ser la primera potencia mundial, derrocando a El Imperio.
 - **Ideología:** **[CANON]** Antepone el conocimiento y los avances a todo, sin importar el precio. Recientemente ha adoptado la magia oscura.
 - **Fortalezas:** **[CANON]** Es fuerte en tecnología y magia oscura (aunque va por detrás de El Imperio en tecnología). En relaciones es débil: es demasiado arrogante.
@@ -75,8 +83,8 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### La Liga
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Centro, una meritocracia dirigida por dos líderes, **Athil** y **Galloux**. **La Liga del Valor** es el nombre completo de su gremio de comerciantes.
-- **Territorio y sede:** **[CANON]** Su sede principal (nombre por definir) está casi en el centro del continente. Su capital (nombre por definir) tiene grandes carreteras que se extienden en todas direcciones. Tiene sedes repartidas por algunos puntos del continente, en su mayoría menores.
+- **Tipo y gobierno:** **[CANON]** Facción del Centro, una **oligarquía** dirigida por dos líderes, **Athil** y **Galloux**. Los líderes llegan por mérito, según su código interno (por confirmar). **La Liga del Valor** es el nombre completo de su gremio de comerciantes.
+- **Territorio y sede:** **[CANON]** Su sede principal (nombre por definir) está casi en el centro del continente. **No tiene capital.** Grandes carreteras se extienden en todas direcciones desde su sede principal (por confirmar). Tiene sedes repartidas por algunos puntos del continente, en su mayoría menores.
 - **Objetivos:** **[CANON]** Ser una gran potencia económica, si no la mayor. La mueve sobre todo la avaricia, pero mantiene un código interno.
 - **Fortalezas:** **[CANON]** Gran potencia económica y poseedora de recursos estratégicos.
 - **Postura:** **[CANON]** Principalmente neutral, siempre abierta a negociar y cerrar acuerdos. Odia profundamente a los bandidos y saqueadores.
@@ -89,7 +97,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Bastión
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Oeste, una monarquía.
+- **Tipo y gobierno:** **[CANON]** Facción del Oeste, una **autocracia marcial**.
 - **Líder:** **[CANON]** **Krastan Leonus**, líder supremo. Es un hombre alto, de pelo y barba completamente negros, que viste una armadura negra de cuerpo completo sin igual, grabada con el escudo del Bastión: una torre rodeada de llamas de la que se alza un puño cerrado. Es hábil y diestro con cualquier arma de la época, pero sobre todo fanático del mandoble.
 - **Territorio y sede:** **[CANON]** Se extiende a lo largo del oeste del mapa, bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **Ignarath**; la agrupación entera se llama El Bastión.
 - **Objetivos:** **[CANON]** Ser la superpotencia militar y establecer «el orden y la paz» según sus propios criterios. No son exactamente los buenos de la película.
