@@ -65,6 +65,13 @@ Explica la traición. **Dirección prevista, no ocurrida.**
 
 **Conversación posterior (futura, cercana a la visión).** El Umbral comparte con El Bastión sus **sospechas, no corroboradas en absoluto**, de que «los señores en las sombras» provocaron el despertar de los Ixthar y son, por tanto, responsables de las tragedias que vinieron después. Eso acerca a El Bastión al bando de El Umbral. También le advierte de que los señores, con raíces en todos los rincones del mundo conocido, intentarán poner a otros, incluso a facciones enteras, en su contra. Krastan responde con gravedad: «La paz siempre ha requerido sacrificios. Podemos repoblar un mundo si muchos caen, pero no podemos reparar el mundo si permitimos que lo destruyan.»
 
+**Desenlace: la visión es real (giro de guion).** La visión está **manipulada** por El Umbral, pero es **completamente real**. Dirección prevista, no ocurrida:
+
+1. Cae El Umbral: el asalto directo de El Imperio, en el **zepelín (barco volador)**, y el asalto a La Aguja Solar.
+2. El Umbral intenta un **ritual fallido como último recurso** y todo sale mal: la zona entera se corrompe en una «grieta» de contaminación que atraviesa el norte del mapa y llega a las puertas de El Bastión, donde Krastan aguarda. Es la misma Grieta de la sección 3.
+3. El Imperio toma **represalias** contra El Bastión.
+4. La tierra y el cielo corrompidos por el ritual, los soldados imperiales y las represalias coinciden con lo que vio: **Krastan muere decapitado**, como en su visión.
+
 ## 4. Arco 6 en adelante
 
 - **Salto de un par de años.**

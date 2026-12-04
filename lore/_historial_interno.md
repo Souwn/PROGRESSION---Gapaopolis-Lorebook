@@ -36,6 +36,7 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 
 - Ajustes del jugador: las anomalías del juego se limitan a no-muertos y criaturas míticas (`08_bestiario.md`; el Ferroespanto queda descartado); «Los señores en las sombras» es un falso nombre que solo usa El Umbral para El Imperio (`02_facciones.md`, `_meta_autor.md`); Krastan Leonus lidera El Bastión y su capital es Ignarath (RC-004); la visión de Krastan, en `_futuro_wip/arco_5_y_la_grieta.md`. Primer invierno y secreto de los no-muertos: principio en META y textos en revisión (preguntas 14 y 15).
 - Pregunta 14 anterior resuelta como R57.
+- Desenlace de la visión de Krastan (real aunque manipulada; muere decapitado tras La Grieta y las represalias imperiales) recogido como FUTURO en `_futuro_wip/arco_5_y_la_grieta.md`.
 
 ## 2026-12-03
 
