@@ -72,6 +72,8 @@ Explica la traición. **Dirección prevista, no ocurrida.**
 3. El Imperio toma **represalias** contra El Bastión.
 4. La tierra y el cielo corrompidos por el ritual, los soldados imperiales y las represalias coinciden con lo que vio: **Krastan muere decapitado**, como en su visión.
 
+**Posibilidad (no cerrada): la entidad oscura manipula a El Umbral.** El Umbral podría estar **parcialmente manipulado** por la entidad oscura con la que ha contactado (ver el origen de Kliff en [`../_meta_autor.md`](../_meta_autor.md)). Esa entidad **no necesita mentir**: le basta con elegir qué verdad revelar. Encaja con la visión de Krastan, que es verdadera pero está usada para empujarlo a una alianza. Estado: `PROPUESTA` del jugador, a tomar como posibilidad y no como canon.
+
 ## 4. Arco 6 en adelante
 
 - **Salto de un par de años.**
