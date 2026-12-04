@@ -162,6 +162,11 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, uno de los dos líderes de La Liga (ver [`02_facciones.md`](02_facciones.md#la-liga)).
 - Kliff solo conoce su nombre y su apodo de oídas, por Mattias Burwils.
 
+### Krastan Leonus
+- **Estado de la ficha:** CANON (fijado por el jugador) · **Situación:** Externo, líder supremo de El Bastión (ver [`02_facciones.md`](02_facciones.md#el-bastión)).
+- Alto, de pelo y barba completamente negros. Viste una armadura negra de cuerpo completo con el escudo del Bastión grabado. Es hábil con cualquier arma de la época, pero fanático del mandoble.
+- Gapaopolis aún no lo conoce.
+
 ### Uxnur
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, líder actual de Los Exiliados (ver [`02_facciones.md`](02_facciones.md)).
 - Le ofreció algo a Unkas por carta; ella la quemó (Unkas III). Contenido de la oferta: Por definir.

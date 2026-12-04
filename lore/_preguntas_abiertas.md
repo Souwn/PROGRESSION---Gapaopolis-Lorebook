@@ -20,6 +20,8 @@ Huecos de lore y dudas pendientes para el jugador, en un solo sitio. Al resolver
 | 11 | **Zorro (META):** ¿se mantiene «autista, o al menos una rarita» tal como lo dijo el jugador, o prefiere otra fórmula en `_meta_autor.md`? | [`_meta_autor.md`](_meta_autor.md) | PDF |
 | 12 | **Lengua de Kliff en el primer encuentro con Unkas:** el jugador rechaza que GAPA le dé la lengua del lugar. Alternativas propuestas: (a) un efecto psíquico de Kliff que Unkas «oye» como su idioma; (b) la lengua de su civilización antigua sobrevive, algo cambiada, en el pueblo de Unkas; (c) se deja sin explicar. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
 | 13 | **Edad aparente de Kliff** y número (N) y destino de los otros revividos. | [`_meta_autor.md`](_meta_autor.md) | Jugador |
+| 14 | **«Los señores en las sombras»:** ¿es otro nombre de todo El Imperio o solo de su círculo oculto? Las crónicas de El Umbral (5495 y 5501) escriben «el Imperio». ¿Lo usa también El Bastión tras la visión? | [`02_facciones.md`](02_facciones.md), [`05_biblioteca_externa`](05_biblioteca_externa/) | Jugador |
+| 15 | **Primer invierno y no-muertos:** en Tarylla #1, Unkas, Ina y Kaelen combaten al esqueleto sombrío y ven la abominación; hay que ajustar para que no los conozcan «tan campantes». Propuesta: la peste y la fiebre como explicación (lo recuerdan como delirio), con Tarylla y en parte Kliff como únicos conscientes. | [`04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md`](04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md), [`08_bestiario.md`](08_bestiario.md) | Jugador |
 
 ## Resueltas
 

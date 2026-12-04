@@ -46,6 +46,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Imperio
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
+- **Nombre:** **[CANON]** Oficialmente se llama **El Imperio**. Las otras facciones que saben de su existencia (¿solo El Umbral?) lo conocen como **«Los señores en las sombras»**.
 - **Tipo y gobierno:** **[CANON]** Un imperio de base monárquica; su líder máximo es **El Emperador**. Sus creencias: Por definir.
 - **Territorio y sede:** **[CANON]** Tiene ciudades por todo el planeta y controla múltiples territorios. Su capital (nombre por definir) está al sur del Bosque oscuro y de Gapaopolis.
 - **Objetivos:** **[CANON]** Son la élite de la élite: mantienen el control del mundo.
@@ -88,8 +89,9 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Bastión
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Oeste, una monarquía; su líder principal está por definir.
-- **Territorio y sede:** **[CANON]** Se extiende a lo largo del oeste del mapa, bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **El Bastión**, que suele dar nombre a toda la agrupación.
+- **Tipo y gobierno:** **[CANON]** Facción del Oeste, una monarquía.
+- **Líder:** **[CANON]** **Krastan Leonus**, líder supremo. Es un hombre alto, de pelo y barba completamente negros, que viste una armadura negra de cuerpo completo sin igual, grabada con el escudo del Bastión: una torre rodeada de llamas de la que se alza un puño cerrado. Es hábil y diestro con cualquier arma de la época, pero sobre todo fanático del mandoble.
+- **Territorio y sede:** **[CANON]** Se extiende a lo largo del oeste del mapa, bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **Ignarath**; la agrupación entera se llama El Bastión.
 - **Objetivos:** **[CANON]** Ser la superpotencia militar y establecer «el orden y la paz» según sus propios criterios. No son exactamente los buenos de la película.
 - **Fortalezas:** **[CANON]** Poder militar y maquinaria militar.
 - **Postura:** **[CANON]** Amistosa con sus aliados, neutral con quien no se le interponga y hostil con cualquiera que se le plante delante o discrepe de su ideología.

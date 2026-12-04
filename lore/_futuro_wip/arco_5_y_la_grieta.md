@@ -54,6 +54,15 @@ Principio: «todo ocurre en todos lados al mismo tiempo, pero la historia se des
 3. El Imperio borra del mapa a «dos megafacciones y media», está presente cuando ocurre el cataclismo y aun así sigue en las sombras.
 4. **Línea de Zorro (futuro relato):** «Aquella tarde bajo la lluvia mi pasado desapareció, y se llevó con él mi futuro.» No habla de su estancia en Gapaopolis, sino literalmente de Kliff.
 
+### La visión de Krastan: por qué El Bastión se alía con El Umbral
+Explica la traición. **Dirección prevista, no ocurrida.**
+
+- **Krastan Leonus**, líder supremo de El Bastión (ver [`../02_facciones.md`](../02_facciones.md)), recibe de El Umbral una visión del futuro que se siente y se vive como real.
+- En ella contempla **Ignarath**, la capital de El Bastión, en ruinas y ardiendo. Todos sus soldados están masacrados sobre un suelo putrefacto e infecto que se marchita y muere, bajo un cielo de un púrpura antinatural.
+- Al volverse, un soldado aún más alto que él lo sujeta sin esfuerzo. Viste una armadura de cuerpo completo parecida a la suya, pero **blanca platinada**. No es el único: otros se abren paso derribando soldados del Bastión. Krastan intenta un golpe mortal con su mandoble, pero se frena al golpear la armadura. El extraño le presiona el cuello, lo agarra por el torso y le **arranca la cabeza**.
+- La visión termina. Krastan, exaltado y confuso, se toma el cuello y agarra de la túnica al **oráculo de El Umbral** para exigirle qué ha sido eso y quiénes eran esos soldados.
+- El oráculo responde: «Una visión de un futuro no muy lejano. Ellos son los señores en la sombra. Juegan con el destino de este mundo y manipulan todo a su antojo desde las sombras. Y ellos ya sabrán que los hemos descubierto, a ellos y a sus oscuros planes: acabar con nuestros dominios y destruir el mundo que hemos forjado. Tenemos que detenerlos, pero nosotros no podemos.»
+
 ## 4. Arco 6 en adelante
 
 - **Salto de un par de años.**
@@ -70,4 +79,4 @@ Principio: «todo ocurre en todos lados al mismo tiempo, pero la historia se des
 
 ## 6. Lo que no se ha recogido
 
-El asistente de esa conversación añadió detalles que el jugador no confirmó y que no son dirección: armaduras blancas con runas verde-azuladas para los veinte soldados imperiales, mercenarios de Cuervo Negro pagados por El Imperio para sabotear a El Umbral, el nexo de GAPA con los árboles de ánima del sureste, la «ironía» de que Unkas esté en la misma mesa que La Liga, y especulaciones sobre Tarylla. Quedan fuera hasta que el jugador diga lo contrario.
+El asistente de esa conversación añadió detalles que el jugador no confirmó y que no son dirección: armaduras blancas con runas verde-azuladas para los veinte soldados imperiales (el color blanco platinado queda confirmado por la visión de Krastan; las runas, no), mercenarios de Cuervo Negro pagados por El Imperio para sabotear a El Umbral, el nexo de GAPA con los árboles de ánima del sureste, la «ironía» de que Unkas esté en la misma mesa que La Liga, y especulaciones sobre Tarylla. Quedan fuera hasta que el jugador diga lo contrario.

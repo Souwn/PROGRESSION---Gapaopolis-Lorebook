@@ -26,10 +26,16 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 | **Zorro** = apodo, **Piaroa** = nombre | — | Piaroa puede cambiar en el futuro. |
 | **Clan Raíz Profunda** = elfos; **Círculo de Driadea** (Círculo Driade) = faunos | Raíz Profunda como faunos; Driadea como elfos | Los nombres estaban invertidos en material de otra conversación. El repositorio ya escribía Driadea = faunos. |
 | **La Grieta** | «La grita» | Es la cicatriz que dejará la caída de La Aguja Solar (futuro). |
+| **Los señores en las sombras** (nombre de El Imperio para otras facciones) | — | Oficialmente sigue siendo «El Imperio» (2026-12-04). |
 | **La diosa GAPA** (primigenia) | «El dios GAPA» | Retcon RC-001 (2026-12-03). |
 | Facción de Kliff: **GAPA** | Imperio de Gapa | «Imperio de Gapa» fue el nombre que dio el juego; no es canon por ahora. |
 | La marca roja del Imperio pegada a GAPA en el mapa: se ignora | — | Es una misión del juego, no lore. |
 | **El Umbral** (Este); **La Liga** (Centro; nombre completo del gremio: La Liga del Valor); **El Bastión** (Oeste) | «República del Este / Central / del Oeste» (término eliminado); «Las Tres Repúblicas» pasa a «Las Tres Potencias» en la crónica; asignación antigua (Umbral militar/Este, Bastión tecnológico/Central, Liga mercantil/Oeste) | El orden vigente es el fijado por el jugador. |
+
+## 2026-12-04
+
+- Ajustes del jugador: las anomalías del juego se limitan a no-muertos y criaturas míticas (`08_bestiario.md`; el Ferroespanto queda descartado); El Imperio sigue siendo «El Imperio», pero para otras facciones es «Los señores en las sombras» (`02_facciones.md`, `_meta_autor.md`); Krastan Leonus lidera El Bastión y su capital es Ignarath (RC-004); la visión de Krastan, en `_futuro_wip/arco_5_y_la_grieta.md`. Primer invierno y secreto de los no-muertos: principio en META y textos en revisión (preguntas 14 y 15).
+- Pregunta 14 anterior resuelta como R57.
 
 ## 2026-12-03
 

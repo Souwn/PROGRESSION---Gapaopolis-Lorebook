@@ -6,6 +6,9 @@ idioma: es
 
 Fauna local, criaturas y animales domesticados. Zhethe es el cuidador principal de los animales de la colonia; Yuld, el antiguo cuidador ([`01_personajes.md`](01_personajes.md)).
 
+## Alcance de lo sobrenatural
+**[CANON]** De las anomalías del juego (DLC *Anomaly*), el lore solo adapta **no-muertos** y **criaturas míticas del entorno**. El resto (ferroespantos, obeliscos, etc.) no tiene sentido en este mundo y no existe en el lore.
+
 ## Plantilla de criatura
 
 ```markdown

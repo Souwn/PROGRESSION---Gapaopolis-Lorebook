@@ -29,7 +29,7 @@ _Fecha de partida:_ Por definir.
 
 | Evento | Detalle (según el jugador) | Adaptación |
 |---|---|---|
-| Ataque | Hubo un ataque de un Ferroespanto. | Pendiente |
+| Ataque | Hubo un ataque de un Ferroespanto. | Descartado (las anomalías del juego se limitan a no-muertos y criaturas míticas) |
 | Colonos nuevos | Lexington (minero, raza no humana) y Krosswynd (agricultor, humano) se han unido a la colonia. | Krosswynd: adaptado (Relato de Zorro #6, Diario de Kliff 2). Lexington: pendiente |
 | Muralla | Se ha construido una muralla exterior mucho más grande que deja dentro el huerto y la granja. | Adaptado (Relato de Zorro #5) |
 | Choza | Zhethe tiene su propia choza junto a la puerta. | Adaptado (Relato de Zorro #5) |

@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-004 — Capital y líder de El Bastión
+- **Fecha de aprobación:** 2026-12-04 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»
+- **Qué cambia:** la capital de El Bastión y su liderazgo.
+- **Antes:** la capital era «El Bastión», que daba nombre a toda la agrupación; el líder estaba por definir.
+- **Después:** la capital es **Ignarath**; la agrupación se llama El Bastión; el líder supremo es **Krastan Leonus**.
+- **Motivo:** mejora narrativa (motivo de la alianza con El Umbral).
+- **Archivos afectados:** `02_facciones.md`, `01_personajes.md`, `_meta_autor.md`, `_futuro_wip/arco_5_y_la_grieta.md`.
+- **Textos in-world a revisar o reescribir:** ninguno.
+- **Tratamiento de lo antiguo:** corregido en la ficha.
+
 ### RC-003 — Las invasiones Ixthar comienzan mucho antes del 5500
 - **Fecha de aprobación:** 2026-12-03 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»

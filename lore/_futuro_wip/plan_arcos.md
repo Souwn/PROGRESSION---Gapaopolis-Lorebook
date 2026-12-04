@@ -254,7 +254,7 @@ Relaciones clave (todas `IDEA` salvo lo de la sección 1):
 | D5 | Kliff trata a Zhethe de forma distinta tras la alarma. | FLEXIBLE | D3 | Kliff, Zhethe | Diario de Kliff |
 | D6 | Intercambio de ganado entre colonia y rancho. | RESERVA | D1 | Zhethe, Yuld | Nota de Zhethe (primera voz) |
 
-**Huecos:** si la incursión llega antes o después de la conspiración (propongo antes, para que Unkas tenga algo que perder); si el Ferroespanto del juego se integra aquí o se deja fuera.
+**Huecos:** si la incursión llega antes o después de la conspiración (propongo antes, para que Unkas tenga algo que perder); el Ferroespanto del juego queda fuera: el jugador limita las anomalías a no-muertos y criaturas míticas.
 
 #### Hilo E · El nuevo templo, las nuevas casas y los túneles
 
