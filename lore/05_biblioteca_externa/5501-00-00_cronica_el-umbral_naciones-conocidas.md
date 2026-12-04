@@ -15,7 +15,7 @@ referencias: [El Umbral, La Liga, El Bastión, Primeros Hombres, Exiliados, Cuer
 
 **Sobre las potencias, los pueblos y el orden del mundo presente**
 
-El mundo conocido se halla dividido entre imperios, potencias, tribus y civilizaciones de muy diversa condición. Algunas han alcanzado un elevado grado de prosperidad; otras perseveran en formas de vida ancestrales. Más allá de sus dominios se extienden tierras ignotas, cuyos moradores y secretos escapan todavía al conocimiento de los eruditos.
+El mundo conocido se halla dividido entre grandes potencias, civilizaciones y tribus de muy diversa condición. Algunas han alcanzado un elevado grado de prosperidad; otras perseveran en formas de vida ancestrales. Más allá de sus dominios se extienden tierras ignotas, cuyos moradores y secretos escapan todavía al conocimiento de los eruditos.
 
 Entre las potencias existentes impera una jerarquía manifiesta, aunque no exenta de incertidumbres.
 
