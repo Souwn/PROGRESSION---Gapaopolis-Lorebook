@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-006 — Mapa: nueva orientación de las facciones
+- **Fecha de aprobación:** 2026-12-04 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4» («aclaración final»)
+- **Qué cambia:** la posición de las facciones en el mapa.
+- **Antes:** El Umbral era del Este, El Bastión del Oeste y Driadea estaba en los bosques del Este.
+- **Después:** Noroeste, El Umbral; Oeste, los faunos; Suroeste, Cuervo Negro; Centro, La Liga, Gapaopolis y los Exiliados; Noreste, los Primeros Hombres; Este, El Bastión y los Ixthar; Sureste, El Imperio y los elfos.
+- **Motivo:** ajustar el canon a la posición real en el mapa del mundo.
+- **Archivos afectados:** `02_facciones.md`, `07_geografia_y_asentamiento.md`, `_preguntas_abiertas.md` (R3, R25, R26, R59), crónica de las naciones conocidas.
+- **Textos in-world a revisar o reescribir:** crónica «(VDI) EU CLXX», ya reescrita. El texto de Zorro sobre «Imperio del Este» (`_futuro_wip`) conserva sus términos.
+- **Tratamiento de lo antiguo:** corregido.
+
 ### RC-005 — Capitales y gobiernos de las Tres Potencias
 - **Fecha de aprobación:** 2026-12-04 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4»

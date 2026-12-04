@@ -23,9 +23,9 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 | Potencia | Zona | Capital | Líderes | Gobierno |
 |---|---|---|---|---|
-| El Umbral | Este | La Aguja Solar | El Círculo Interior | Alto Consejo Aristocrático |
+| El Umbral | Noroeste | La Aguja Solar | El Círculo Interior | Alto Consejo Aristocrático |
 | La Liga del Valor | Centro | No tiene | Athil «El Generoso» y Galloux | Oligarquía |
-| El Bastión | Oeste | Ignarath | Krastan Leonus | Autocracia marcial |
+| El Bastión | Este | Ignarath | Krastan Leonus | Autocracia marcial |
 
 ## Plantilla de facción
 
@@ -69,8 +69,8 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Umbral
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando) ⚠️ zona de cambio posible
-- **Tipo y gobierno:** **[CANON]** Facción del Este, de gobierno aristocrático: un **Alto Consejo Aristocrático**, que es **El Círculo Interior**. No tiene un líder único. La sociedad se divide en clases: no viven igual un aristócrata de la torre de la Aguja Solar, un residente de la ciudad y un aldeano de las afueras.
-- **Territorio y sede:** **[CANON]** Su capital y sede principal es **La Aguja Solar**, un templo-biblioteca, al este de las montañas nevadas del norte. Se concentra sobre todo en el este del norte y, en parte, también por el este (no del todo al este). Tiene sedes menores repartidas por el este.
+- **Tipo y gobierno:** **[CANON]** Facción del Noroeste, de gobierno aristocrático: un **Alto Consejo Aristocrático**, que es **El Círculo Interior**. No tiene un líder único. La sociedad se divide en clases: no viven igual un aristócrata de la torre de la Aguja Solar, un residente de la ciudad y un aldeano de las afueras.
+- **Territorio y sede:** **[CANON]** Su capital y sede principal es **La Aguja Solar**, un templo-biblioteca, en el noroeste del mapa. Tiene sedes menores repartidas por esa zona.
 - **Objetivos:** **[CANON]** Ser la primera potencia mundial, derrocando a El Imperio.
 - **Ideología:** **[CANON]** Antepone el conocimiento y los avances a todo, sin importar el precio. Recientemente ha adoptado la magia oscura.
 - **Fortalezas:** **[CANON]** Es fuerte en tecnología y magia oscura (aunque va por detrás de El Imperio en tecnología). En relaciones es débil: es demasiado arrogante.
@@ -97,9 +97,9 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 
 ### El Bastión
 - **Estado:** CANON (ficha genérica fijada por el jugador; se irá ampliando)
-- **Tipo y gobierno:** **[CANON]** Facción del Oeste, una **autocracia marcial**.
+- **Tipo y gobierno:** **[CANON]** Facción del Este, una **autocracia marcial**.
 - **Líder:** **[CANON]** **Krastan Leonus**, líder supremo. Es un hombre alto, de pelo y barba completamente negros, que viste una armadura negra de cuerpo completo sin igual, grabada con el escudo del Bastión: una torre rodeada de llamas de la que se alza un puño cerrado. Es hábil y diestro con cualquier arma de la época, pero sobre todo fanático del mandoble.
-- **Territorio y sede:** **[CANON]** Se extiende a lo largo del oeste del mapa, bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **Ignarath**; la agrupación entera se llama El Bastión.
+- **Territorio y sede:** **[CANON]** Se extiende por el este del mapa, junto a los Ixthar y bastante cerca de las tierras de El Imperio (por eso conoce su existencia). Su capital es **Ignarath**; la agrupación entera se llama El Bastión.
 - **Objetivos:** **[CANON]** Ser la superpotencia militar y establecer «el orden y la paz» según sus propios criterios. No son exactamente los buenos de la película.
 - **Fortalezas:** **[CANON]** Poder militar y maquinaria militar.
 - **Postura:** **[CANON]** Amistosa con sus aliados, neutral con quien no se le interponga y hostil con cualquiera que se le plante delante o discrepe de su ideología.
@@ -109,7 +109,7 @@ Organizaciones, imperios y grupos del mundo. Solo se listan los nombres ya menci
 - **Qué sabe de Gapaopolis:** **[CANON]** Aún no la conoce.
 
 ### Otras (nombradas en la crónica de El Umbral, BORRADOR)
-- **Círculo de Driadea:** **[CANON]** tribu de **faunos**, magia forestal, bosques profundos del Este. Mala relación con El Umbral.
+- **Círculo de Driadea:** **[CANON]** tribu de **faunos**, magia forestal, bosques profundos del Oeste. Mala relación con El Umbral.
 - **Colmena de los Ixthar:** civilización insectoide que conquistó las montañas de la tribu antigua; su colonia reside ahora muy cerca de Gapaopolis. (BORRADOR.)
 - **Los Exiliados:** antiguos moradores de esas montañas, antes conocidos como la «tribu de las montañas»; sobreviven en campos fúngicos. Su líder actual es **Uxnur** (BORRADOR). **[CANON]** [Unkas](01_personajes.md#unkas) es una Exiliada: las cuevas de las montañas de donde procede son las que hoy controlan los Ixthar. **[CANON]** Los Exiliados hostigan a La Liga del Valor, que los cuenta entre sus enemigos directos.
 - **Los Primeros Hombres:** sociedad precaria de neandertales.

@@ -34,6 +34,8 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 
 ## 2026-12-04
 
+- Crónica de las naciones conocidas reordenada y reescrita según el jugador: Tres Potencias, pueblos (Primeros Hombres, Exiliados, Cuervo Negro, Ixthar, faunos), Los Señores en las Sombras como sección confidencial y consideraciones finales. Retcon RC-006 con la nueva orientación de las facciones.
+
 - Retcon RC-005: tabla de las Tres Potencias en `02_facciones.md` (capitales, líderes y gobiernos). Se corrigen los nombres «Athilus» y «Gallous» a los canónicos **Athil** y **Galloux**.
 
 - Crónica «(VDI) EU CLXX»: la sección I pasa a llamarse «Los Señores en las Sombras» con el texto revisado por el jugador (sin títulos reales ni voto de silencio); ajustadas las otras menciones del Imperio en la misma crónica y la ficha del Imperio en `02_facciones.md`. La crónica secreta de 5495 sigue diciendo «el Imperio» (pregunta 15).
