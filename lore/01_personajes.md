@@ -32,7 +32,7 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **[BORRADOR]** Sanó de forma inusualmente rápida de las heridas del oso y se puso a trabajar casi enseguida: cantería, serrería y fabricación. Improvisó una barricada, un segundo petate, una hoguera reforzada, un tendedero y un huerto junto al lago. Es un manitas, pero al principio no sabía cocinar ni distinguir un hongo curativo de uno tóxico. Daba por hecho que Unkas se unía a su refugio, aún inexistente.
 - Edad, motivaciones profundas, relaciones, trayectoria: Por definir.
 - **Vínculo con los fallecidos (BORRADOR, según el jugador):** Kliff convivió con [Kaelen](#kaelen), [Liry](#liry) y [Ozan](#ozan); verlos saqueados lo desestabiliza.
-- **Datos de los textos (BORRADOR, verano del 5502):** escribe cada vez menos y esconde lo que escribe por miedo a que lo espíen; alguien ha movido los muebles de su sala y sospecha que hay un enemigo en su hogar. Le impuso a Zorro un castigo por reclutar a Krosswynd sin permiso, aunque admite que demostró liderazgo y valora levantárselo. Interrogó a Krosswynd antes de aceptarlo. Ve a Zorro y Tarylla como el «músculo científico» de la ciudad.
+- **Datos de los textos (BORRADOR, verano del 5502):** escribe cada vez menos y esconde lo que escribe por miedo a que lo espíen; alguien ha movido los muebles de su sala y sospecha que hay un enemigo en su hogar. Le impuso a Zorro un castigo por reclutar a Krosswynd sin permiso, aunque admite que demostró liderazgo y empatía y valora levantárselo; incluso se plantea si es la persona indicada en quien confiar. Interrogó a Krosswynd antes de aceptarlo. Ve a Zorro y Tarylla como el «músculo científico» de la ciudad. Planea levantar casas pequeñas con Ina para resolver la falta de camas y el descontento con el barracón. Sale él mismo a explorar y a cazar y se pregunta si el aumento de bandidos se debe a que Zhethe los mantenía lejos. «Mi instinto no solía fallar…»
 - Documentos: [Diario de Kliff](04_personales/5501-00-00_diario_kliff_secuelas-del-invierno.md), [La sombra de la sospecha](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md).
 
 ### Unkas
@@ -141,10 +141,11 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 ## Recién llegados
 
 ### Lexington
-- **Situación:** Recién llegado · Se une el 11º de Septumbre del 5501: «experimentado minero obsesionado con las rocas» (BORRADOR). Por ahora es un minero sin lore más definido; su origen está por definir.
+- **Situación:** Recién llegado · Se une el 11º de Septumbre del 5501: «experimentado minero obsesionado con las rocas» (BORRADOR). Por ahora es un minero sin lore más definido; su origen está por definir. Dice haber oído hablar de La Liga, sin contacto directo, y opina que tener aliados es importante.
 
 ### Krosswynd
 - **Estado de la ficha:** BORRADOR · **Situación:** Recién llegado (primer tercio de Junligosto del 5502).
+- **Trato con La Liga (BORRADOR):** de vez en cuando comerció hierbas y cultivos con La Liga a cambio de recursos básicos; los califica de amables.
 - **Rol:** Granjero errante, humano; según Zorro es un nómada, un hombre alto, fornido y moreno, experto en bayas y tímido. Sabe lo que es un tomate.
 - **Llegada (BORRADOR):** Zorro lo vio desde la muralla, lo evaluó y lo dejó entrar al ver bandidos acechando fuera. Kliff lo sometió a un interrogatorio y pasó sus filtros; Zorro lo describe como apto y sano, ni maníaco ni bandido. Unkas desconfía de él (no sabe que Kliff lo evaluó).
 - Origen y trayectoria previa: Por definir.
@@ -156,11 +157,11 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 
 ### Mattias Burwils
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, de La Liga del Valor.
-- Representante del campamento de comerciantes de La Liga cercano a Gapaopolis. Avisó de la situación a su dirigente, «Athil El Generoso» (Diario de Kliff 2, segundo tercio de Junligosto del 5502).
+- Explorador y comerciante de La Liga, representante del campamento cercano a Gapaopolis. Sorprendió a Kliff cuando este exploraba, ordenó bajar las armas, le preguntó si hablaba su idioma y lo invitó a comer carne y «maíz» (planta del lejano oeste). Busca rutas comerciales. Pidió refuerzos a un asentamiento de La Liga, a «7 lunas» (Diario de Kliff 2, Junligosto del 5502).
 
 ### Athil «El Generoso»
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, uno de los dos líderes de La Liga (ver [`02_facciones.md`](02_facciones.md#la-liga)).
-- Kliff solo conoce su nombre y su apodo de oídas, por Mattias Burwils.
+- Kliff aún no lo menciona en ningún texto. El diario anterior citaba su nombre y su apodo por Mattias; se retiró en la revisión del 5 de diciembre.
 
 ### Krastan Leonus
 - **Estado de la ficha:** CANON (fijado por el jugador) · **Situación:** Externo, líder supremo de El Bastión (ver [`02_facciones.md`](02_facciones.md#el-bastión)).
