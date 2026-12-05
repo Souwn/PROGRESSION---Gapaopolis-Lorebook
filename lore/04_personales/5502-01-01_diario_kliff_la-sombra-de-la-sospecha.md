@@ -7,7 +7,7 @@ fecha_inworld: 5502-01-01   # 1º de Marzimayo del 5502; entradas 2 a 6 en Junli
 periodo: presente
 lugar: Gapaopolis
 estado_canon: BORRADOR
-conocimiento_del_narrador: Líder de la colonia. Cree haber llevado a la colonia sin desgracias durante el invierno; vigila a Unkas y Zhethe y no sabe en quién confiar. Nota que alguien ha movido los muebles de su sala y sospecha que hay un enemigo en casa. Conoce a La Liga del Valor desde el intercambio cultural del otoño del 5501 y, desde Junligosto del 5502, por el campamento de Mattias Burwils; sospecha que su presencia atrae bandidos y no quiere depender de ellos para su seguridad. No nombra a los bandos del norte ni a los líderes de La Liga.
+conocimiento_del_narrador: Líder de la colonia. Cree haber llevado a la colonia sin desgracias durante el invierno; vigila a Unkas y Zhethe y no sabe en quién confiar. Nota que alguien ha movido los muebles de su sala y sospecha que hay un enemigo en casa. Conoce a La Liga del Valor desde Junligosto del 5502, por el campamento de Mattias Burwils; sospecha que su presencia atrae bandidos y no quiere depender de ellos para su seguridad. No nombra a los bandos del norte ni a los líderes de La Liga.
 referencias: [Kliff, Unkas, Zhethe, Zorro, Krosswynd, Ina, Tarylla, Lexington, Yuld, La Liga, Mattias Burwils, GAPA]
 ---
 
@@ -49,7 +49,7 @@ Los asaltos de bandidos han ido en aumento. Imagino que se debe a que empezamos 
 
 **Primer tercio de Junligosto, 5502 (más tarde)**
 
-Durante una exploración rutinaria por el exterior, en busca de animales que cazar, di con un pequeño campamento. Pensé que serían más bandidos, pero esta gente tenía un aspecto mucho más cuidado, casi agraciado. Mientras los observaba desde los arbustos, uno de ellos me sorprendió por la espalda. Creí que me tocaría pelear; en lugar de eso, ordenó a los guardias que bajaran las armas, me preguntó si hablaba su idioma y se presentó: Mattias Burwils, explorador y comerciante de La Liga del Valor, la misma facción con la que tratamos en el intercambio cultural del otoño pasado y que, según él, es mucho mayor de lo que yo suponía.
+Durante una exploración rutinaria por el exterior, en busca de animales que cazar, di con un pequeño campamento. Pensé que serían más bandidos, pero esta gente tenía un aspecto mucho más cuidado, casi agraciado. Mientras los observaba desde los arbustos, uno de ellos me sorprendió por la espalda. Creí que me tocaría pelear; en lugar de eso, ordenó a los guardias que bajaran las armas, me preguntó si hablaba su idioma y se presentó: Mattias Burwils, explorador y comerciante de una facción mucho mayor que la nuestra, al parecer conocida como La Liga del Valor.
 
 Mattias fue extraordinariamente amistoso. Me invitó a su pequeño campamento a conversar y a comer: carne y «maíz», como él lo llama, una planta que, según dice, procede del lejano oeste. Está explorando nuevas tierras y buscando abrir rutas comerciales, para beneficio propio y de civilizaciones emergentes como la nuestra.
 
@@ -94,6 +94,6 @@ Mattias dice que ha pedido refuerzos: ha enviado un mensaje a un asentamiento de
 - Continúa el [Diario de Kliff: Secuelas del Invierno](5501-00-00_diario_kliff_secuelas-del-invierno.md).
 - «Tercio» = bloque de 5 días del mes (1º–5º, 6º–10º, 11º–15º); las entradas llevan el tercio en lugar del día. Las fechas de las entradas 3 a 6 son provisionales: el jugador no las indicó. Zorro #6 es de los días 1º–3º y Unkas III del tercer tercio (11º–15º), así que todas estas entradas caben entre ambos. Kliff dijo que escribía menos; el aumento de entradas se explica porque son registros de la ciudad, no sus sospechas.
 - Aporta: Zorro recluta a Krosswynd y Kliff le impone un castigo que valora levantar; Kliff escribe menos y esconde lo que escribe; los muebles de su sala han sido movidos; plan de casas pequeñas con Ina por falta de camas; Kliff sale a explorar y a cazar y se pregunta si el aumento de bandidos se debe a que Zhethe dejó de mantenerlos lejos; encuentro con Mattias Burwils; opiniones de la colonia sobre La Liga; Ina dibuja blasones de copas (una dorada, con rubíes; otra verde) que corresponden a los dos bandos de La Liga (ver [`02_facciones.md`](../02_facciones.md#la-liga)); informes de bandidos; Mattias pide refuerzos a un asentamiento de La Liga, a «7 lunas» (Kliff cree que son 7 días).
-- Adaptaciones mías (pendientes de confirmar): se menciona el intercambio cultural del otoño del 5501 para no contradecir que La Liga ya era conocida; «Burwils» sigue con una sola «l» como en el resto del canon; no aparecen ya la propuesta de asamblea con las tres potencias ni el nombre «Athil El Generoso», que estaban en la versión anterior.
+- Adaptaciones mías (pendientes de confirmar): «Burwils» sigue con una sola «l» como en el resto del canon; no aparecen ya la propuesta de asamblea con las tres potencias ni el nombre «Athil El Generoso», que estaban en la versión anterior.
 - Kliff no nombra a los grupos del norte; su identidad real es información de autor (ver [`../_meta_autor.md`](../_meta_autor.md)).
 - Yuld no aparece en estas entradas; Kliff solo se pregunta si seguirá en la granja cercana.

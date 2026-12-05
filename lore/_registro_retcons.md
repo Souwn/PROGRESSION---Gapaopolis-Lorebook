@@ -23,6 +23,17 @@ Copia la plantilla, numera con el siguiente `RC-###` y añádelo **arriba** de l
 
 ## Retcons aprobados
 
+### RC-007 — Se elimina el «intercambio cultural» con La Liga (Septumbre del 5501)
+- **Fecha de aprobación:** 2026-12-05 (fecha real)
+- **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4» («4. ELIMINARLO»)
+- **Qué cambia:** el primer contacto con La Liga.
+- **Antes:** el 13º–14º de Septumbre del 5501 Kliff y Tarylla asistían a un «intercambio cultural» donde conocían a La Liga del Valor.
+- **Después:** ese encuentro no existe. El primer contacto con La Liga es el de Kliff con Mattias Burwils durante una exploración, en Junligosto del 5502.
+- **Motivo:** el jugador decide que el nuevo primer contacto es el de Mattias; el intercambio cultural estorbaba.
+- **Archivos afectados:** `00_cronologia.md`, `02_facciones.md`, `_preguntas_abiertas.md` (R60).
+- **Textos in-world reescritos:** Diario de Kliff 1 (se eliminan las entradas del 13º y 14º de Septumbre del 5501); Diario de Kliff 2 (Mattias aparece como primer contacto).
+- **Tratamiento de lo antiguo:** eliminado, sin conservar la versión anterior.
+
 ### RC-006 — Mapa: nueva orientación de las facciones
 - **Fecha de aprobación:** 2026-12-04 (fecha real)
 - **Aprobado por:** jugador (Gabriel), hilo «Reajustar el canon de los arcos 2 a 4» («aclaración final»)
