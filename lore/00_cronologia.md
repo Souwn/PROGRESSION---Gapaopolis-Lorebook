@@ -70,12 +70,12 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 **[CANON]** Orden en que ocurre **lo que cuentan** los textos conservados (no el orden en que se escribieron). Enlazado desde [`03_bitacoras`](03_bitacoras/README.md) y [`04_personales`](04_personales/README.md).
 
 **Excepciones:**
-- Las crónicas de El Umbral ([`05_biblioteca_externa`](05_biblioteca_externa/README.md)) suelen ser anteriores incluso a la colonia. La crónica «VDI» (5501) es posterior; menciona la invasión de los Ixthar, que ocurre en el 5500 y está asociada a Unkas.
+- Las crónicas de El Umbral ([`05_biblioteca_externa`](05_biblioteca_externa/README.md)) suelen ser anteriores incluso a la colonia. La crónica «VDI» (5501) es posterior; menciona la invasión de los Ixthar, cuyas incursiones comienzan mucho antes del 5500 y que está asociada a Unkas.
 - El diario de Kliff abarca todo el primer año; sus entradas se reparten por la lista.
 
 | # | Texto | Qué cuenta |
 |---|---|---|
-| 1 | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | Los registros más tempranos. Describe Gapaopolis como una cueva; su final se refiere al momento en que escribe. |
+| 1 | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | Los registros más tempranos. Describe Gapaopolis como una cueva; su final se refiere al momento en que escribe. Los primeros días con Kliff se amplían en un borrador aparte (aún no archivado). |
 | 2 | [Tarylla #1](04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md) | Los eventos del invierno. |
 | 3 | [Diario de Kliff](04_personales/5501-00-00_diario_kliff_secuelas-del-invierno.md), 3º–12º Marzimayo | El estado posterior al invierno. |
 | 4 | Tarylla #2 | Lo que ha hecho durante la primavera. |
@@ -100,8 +100,8 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 | 23 | [Kliff, 1º Marzimayo del 5502](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md) | Comienza el tercer año; el invierno pasó sin desgracias; quiere vigilar a Unkas y Zhethe. |
 | 24 | Zorro #5 | La muralla nueva y grande; Tarylla sale al sol con una estaca («control de calidad»). Marzimayo del 5502, sin día exacto. |
 | 25 | [Zorro #6](04_personales/5501-00-00_diario_zorro_quejas-y-relatos.md), 1º–3º Junligosto del 5502 | Zorro recluta a Krosswynd; Kliff la castiga a dormir en el huerto. Escrito de noche, desde el huerto. |
-| 26 | [Kliff, Primer tercio de Junligosto del 5502](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md) | Escribe menos y esconde lo que escribe; muebles movidos en su sala; campamento de La Liga y sus dos bandos. |
-| 27 | Kliff, Segundo tercio de Junligosto del 5502 | Informes de La Liga sobre bandidos; Mattias Burwils y «Athil El Generoso»; asamblea propuesta. |
+| 26 | [Kliff, Primer tercio de Junligosto del 5502](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md) | Escribe menos y esconde lo que escribe; muebles movidos en su sala; castigo a Zorro que valora levantar; casas pequeñas con Ina; sale a explorar y encuentra el campamento de Mattias Burwils (La Liga). |
+| 27 | Kliff, Segundo tercio de Junligosto del 5502 | Reunión con la colonia sobre La Liga; visita al campamento y blasones de copas dibujados por Ina; informes de bandidos y petición de refuerzos a «7 lunas». |
 | 28 | [Unkas III](04_personales/5502-02-00_nota_unkas_unkas-iii.md), tercer tercio de Junligosto del 5502 | Cansada de la locura de la colonia; menciona la oferta de Uxnur que quemó. |
 
 **[CANON]** Los eventos con las rocas (el mímico) ocurrieron «mucho antes» de la llegada de Lexington.
@@ -112,8 +112,9 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 |---|---|---|---|---|
 | 1º Marzimayo 5500 | Comienza la partida | — | Jugador (chat) | **CANON** |
 | ~1º Marzimayo 5500 | Kliff funda Gapaopolis, ciudad de GAPA (aproximadamente al inicio de la partida) | Kliff | Jugador (chat); Diario de Kliff | **CANON** el hecho y la fecha aproximada |
-| 5500 | Unkas, separada de su grupo, es salvada por Kliff y se une a él | Unkas, Kliff | [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md); jugador | BORRADOR |
-| 5500 | Invasión de los Ixthar a las montañas (mencionada en la crónica «VDI», posterior); Unkas, exiliada de esas montañas (las cuevas de donde procede son las que controlan hoy los Ixthar), huye y se une a Kliff | Unkas, Ixthar | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** el año |
+| Mucho antes del 5500 | Comienzan las invasiones de los Ixthar a las montañas (mencionadas en la crónica «VDI», posterior); acaban expulsando a sus antiguos moradores, los Exiliados | Ixthar, Exiliados | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** |
+| Principios del 5500 (primeras semanas) | Unkas corre hacia una columna de humo, el oso casi la alcanza y Kliff, que sale de la nada, la rescata. Ella lo arrastra a su cueva, donde Kliff había encendido una hoguera y preparado un petate; busca setas comestibles y medicinales y se queda por miedo al oso y para devolver el favor. Kliff sana de forma inusualmente rápida y se pone a trabajar (cantería, serrería, fabricación): barricada improvisada, segundo petate, hoguera reforzada, tendedero y un huerto junto a un lago cercano. No sabe cocinar ni distingue un hongo curativo de uno tóxico, y da por hecho que «Unkas se une a su refugio». | Unkas, Kliff | Jugador (chat); [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md) | BORRADOR |
+| 5500 | Unkas, exiliada de esas montañas (las cuevas de donde procede son las que controlan hoy los Ixthar), se separa de su pueblo, que huye en otra dirección, y se une a Kliff tras ser salvada por él | Unkas, Ixthar | [Crónica de las naciones conocidas](05_biblioteca_externa/5501-00-00_cronica_el-umbral_naciones-conocidas.md); jugador | **CANON** el año |
 | Difebrero 5500 | Invierno devastador: peste, hambruna y frío; mueren animales y colonos | Colonia | Kliff, Tarylla #1, carta de Yuld; jugador | **CANON** el año |
 | Difebrero 5500 | Muere Liry, una niña, por la peste | Liry | Jugador (chat) | **CANON** la causa |
 | 5500 | Primera niebla (antes del invierno) y segunda niebla (en pleno invierno): aberración y esqueleto sombrío | Kliff, Tarylla, Ina, Unkas, Kaelen | [Notas de Tarylla](04_personales/5501-00-00_nota_tarylla_notas-1-a-5.md) | BORRADOR |
@@ -127,7 +128,6 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 | Septumbre 5501 (antes del 4º) | El mímico (rocas de la excavación) ataca a Tarylla en su cueva | Tarylla | Tarylla #4; jugador | BORRADOR |
 | 4º Septumbre 5501 | Diluvio nocturno: se pierde la mitad de la cosecha; Zhethe sale a cazar al bosque profundo | Kliff, Zorro, Unkas, Ina, Zhethe | Kliff; Zorro #2; Tarylla #5 | BORRADOR |
 | 11º Septumbre 5501 | Llega Lexington, minero | Lexington | Diario de Kliff | BORRADOR |
-| 13º–14º Septumbre 5501 | «Intercambio cultural» con La Liga (del Valor) | Kliff, Tarylla | Diario de Kliff | BORRADOR |
 | Final del otoño – comienzo del invierno 5501 | Tarylla se acerca a Zorro por la conservación de alimentos (tras los sueños de Tarylla) | Tarylla, Zorro | Zorro #3; orden de las notas | BORRADOR |
 | 2º Difebrero 5501 | Comienza el invierno (-15 ºC a -2 ºC); Zorro pide trabajar en desarrollo e innovación con Tarylla | Kliff, Zorro, Tarylla | Diario de Kliff | BORRADOR |
 | 11º Difebrero 5501 | Caja de madera que enfría (hongos y sal); sacrificio de ganado | Tarylla, Zorro, Kliff | Diario de Kliff | BORRADOR |
@@ -136,8 +136,8 @@ Después, según los textos: Zorro (Junligosto del 5501) y Lexington (11º de Se
 | 1º Marzimayo 5502 | Comienza el tercer año; han sobrevivido al invierno sin desgracias; Kliff querría vigilar más a Unkas y Zhethe | Kliff | [Diario de Kliff 2](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md) | BORRADOR |
 | Marzimayo 5502 | Se termina la muralla nueva y grande, que encierra huerto y granja; Zhethe tiene su choza junto a la puerta; Tarylla sale al sol y revisa los muebles con una estaca gigante | Zorro, Kliff, Zhethe, Tarylla | Relato de Zorro #5 | BORRADOR |
 | 1º–3º Junligosto 5502 | Zorro ve a Krosswynd desde la muralla, lo evalúa y lo deja entrar al ver bandidos acechando; Kliff lo interroga y castiga a Zorro a dormir el verano en el huerto | Zorro, Krosswynd, Kliff | Relato de Zorro #6; Diario de Kliff 2 | BORRADOR |
-| Primer tercio de Junligosto 5502 | Kliff escribe menos por miedo a que lo espíen y nota que alguien ha movido los muebles de su sala; Ina dibuja los blasones de La Liga | Kliff, Ina | Diario de Kliff 2 | BORRADOR |
-| Segundo tercio de Junligosto 5502 | La Liga informa de robos y asaltos a su campamento, a Gapaopolis y a una granja cercana; Mattias Burwils avisa a «Athil El Generoso»; se propone una asamblea con La Liga, El Umbral y El Bastión | Kliff, Mattias Burwils, Athil | Diario de Kliff 2 | BORRADOR |
+| Primer tercio de Junligosto 5502 | Kliff escribe menos por miedo a que lo espíen y nota que alguien ha movido los muebles de su sala; valora retirar el castigo a Zorro; sale a explorar y a cazar y encuentra el campamento de Mattias Burwils | Kliff, Mattias Burwils | Diario de Kliff 2 | BORRADOR |
+| Segundo tercio de Junligosto 5502 | Reunión con la colonia sobre La Liga (Tarylla, Zorro, Krosswynd, Lexington opinan); Kliff, Ina y Tarylla visitan el campamento y Ina dibuja los blasones de copas; Mattias informa de asaltos en caminos, a su campamento, a Gapaopolis y a una granja cercana y pide refuerzos, que llegarán en «7 lunas» | Kliff, Ina, Tarylla, Mattias Burwils | Diario de Kliff 2 | BORRADOR |
 | Tercer tercio de Junligosto 5502 | Unkas, agotada, anota su visión de la colonia; había quemado una carta con una oferta de Uxnur | Unkas | [Unkas III](04_personales/5502-02-00_nota_unkas_unkas-iii.md) | BORRADOR |
 
 ## Conflictos y dudas cronológicas abiertas

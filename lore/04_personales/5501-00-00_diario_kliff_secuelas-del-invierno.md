@@ -8,7 +8,7 @@ periodo: presente
 lugar: Gapaopolis
 estado_canon: BORRADOR
 conocimiento_del_narrador: Líder de la colonia. Niega la niebla y los fenómenos paranormales; sospecha cada vez más de Unkas y Zhethe. Narrador poco fiable en lo emocional (ver Unkas II).
-referencias: [Kliff, Unkas, Zhethe, Zorro, Yuld, Lexington, Tarylla, GAPA, La Liga]
+referencias: [Kliff, Unkas, Zhethe, Zorro, Yuld, Lexington, Tarylla, GAPA]
 ---
 
 # Diario de Kliff Paellus: Secuelas del Invierno
@@ -19,7 +19,7 @@ Diario de Kliff Paellus, año 5501.
 
 Comienzo a escribir este diario en mi segundo año en estas tierras, a lo largo del primero ocurrieron innumerables eventos y situaciones. Podríamos decir que he pasado de ser un paria sin esperanza refugiado en una cueva mohosa, a fundar mi propia... pequeña civilización. La mayor adversidad con la que hemos lidiado, ha sido el cruel invierno que pareció durar más que las otras estaciones del año juntas. Y en más de una ocasión ha estado por borra del mapa antes de que siquiera pudiéramos comenzar a escribir la historia de Gapaopolis, nuestra historia.
 
-Gracias al dios GAPA, no solo hemos sobrevivido hasta la primavera, hemos creado los cimientos de lo que será un refugio permanente con el que podremos hacer frente a lo que ose desafiarnos.
+Gracias a la diosa GAPA, no solo hemos sobrevivido hasta la primavera, hemos creado los cimientos de lo que será un refugio permanente con el que podremos hacer frente a lo que ose desafiarnos.
 
 
 **12º de Marzimayo del 5501**
@@ -57,14 +57,6 @@ He enviado a Zhethe a los bosques profundos en busca de más presas para abastec
 
 Hemos recibido a un nuevo integrante en la colonia, Lexington, un experimentado minero obsesionado con las rocas.
 
-**13º de Septumbre de 5501**
-
-Hemos sido convocados a "un intercambio cultural", podría ser una magnífica ocasión para intercambiar información con otra facción y establecer lazos. Asistiré junto a Tarylla. No planeamos estar fuera de la ciudad más de un día.
-
-**14º de Septumbre de 5501**
-
-El intercambio cultural fue interesante, conocimos a una facción con bastante influencia, se hacen llamar La Liga del Valor, o simplemente La Liga. Al parecer son comerciantes, se han interesado en estrechar lazos en un futuro no lejano.
-
 **2º de Difebrero del 5501**
 
 El invierno ha llegado, la temperatura oscila entre los -15ºC y los -2ºC, pero con toda la ropa de lana que hemos acumulado es mucho más soportable que la última vez. Tenemos reservas de madera para los fuegos, trampas armadas en el exterior de la muralla y reservas de comida para sobrevivir las primeras semanas sin problemas, del resto tendrá que encargarse Zhethe.
@@ -90,5 +82,6 @@ Zhethe me ha dicho cosas imposibles. Cosas que él no puede saber. Solo Ina, Unk
 ---
 **Notas de edición (fuera del mundo):**
 - Fuente de los hechos: texto aportado por el jugador (archivado literalmente, con su ortografía original).
-- Dependencias de canon: calendario de meses fusionados (Marzimayo, Junligosto, Septumbre, Difebrero), ver `00_cronologia.md`; Yuld, Lexington, La Liga.
+- Dependencias de canon: calendario de meses fusionados (Marzimayo, Junligosto, Septumbre, Difebrero), ver `00_cronologia.md`; Yuld, Lexington.
+- Se eliminaron las entradas del 13º y 14º de Septumbre del 5501 (el «intercambio cultural» con La Liga) por decisión del jugador (RC-007, 5 de diciembre de 2026): el primer contacto con La Liga pasa a ser el de Mattias Burwils en Junligosto del 5502.
 - Posibles incoherencias a revisar: ver «Conflictos y dudas abiertas» en `00_cronologia.md`.

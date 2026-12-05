@@ -26,9 +26,43 @@ Si el jugador usa un término antiguo, **se entiende el vigente** y se escribe s
 | **Zorro** = apodo, **Piaroa** = nombre | — | Piaroa puede cambiar en el futuro. |
 | **Clan Raíz Profunda** = elfos; **Círculo de Driadea** (Círculo Driade) = faunos | Raíz Profunda como faunos; Driadea como elfos | Los nombres estaban invertidos en material de otra conversación. El repositorio ya escribía Driadea = faunos. |
 | **La Grieta** | «La grita» | Es la cicatriz que dejará la caída de La Aguja Solar (futuro). |
+| **Los señores en las sombras** (falso nombre que El Umbral da a El Imperio) | — | Solo lo usa El Umbral, por desconocimiento; El Imperio no se reconoce con él (2026-12-04). |
+| **La diosa GAPA** (primigenia) | «El dios GAPA» | Retcon RC-001 (2026-12-03). |
 | Facción de Kliff: **GAPA** | Imperio de Gapa | «Imperio de Gapa» fue el nombre que dio el juego; no es canon por ahora. |
 | La marca roja del Imperio pegada a GAPA en el mapa: se ignora | — | Es una misión del juego, no lore. |
 | **El Umbral** (Este); **La Liga** (Centro; nombre completo del gremio: La Liga del Valor); **El Bastión** (Oeste) | «República del Este / Central / del Oeste» (término eliminado); «Las Tres Repúblicas» pasa a «Las Tres Potencias» en la crónica; asignación antigua (Umbral militar/Este, Bastión tecnológico/Central, Liga mercantil/Oeste) | El orden vigente es el fijado por el jugador. |
+
+## 2026-12-04
+- RC-007: eliminado el «intercambio cultural» con La Liga (13º–14º de Septumbre del 5501). Quitadas las dos entradas del Diario de Kliff 1; Mattias pasa a ser el primer contacto en el Diario de Kliff 2. Actualizados cronología, `02_facciones.md` y preguntas (R60).
+- Diario de Kliff 2 reescrito (5 de diciembre): primer tercio de Junligosto revisado y cuatro entradas nuevas (Mattias, reunión con la colonia, blasones de copas, refuerzos a 7 lunas). Unkas III: «acusa» pasa a «insinúa». Sincronizados cronología, fichas (Kliff, Mattias, Athil, Krosswynd, Lexington) y La Liga en `02_facciones.md`. Pregunta 17 abierta.
+- Relato de Zorro #6 revisado por el jugador (marcos «Empecemos por algo bueno» / «Vuelta a lo malo», Krosswynd «hombre corriente y honrado», decisión de dejarlo entrar, desenlace con «abono para el huerto» y «orgullosa de ambos»). «Querido diario» sigue siendo de Zorro.
+- Unkas III ajustado: sin «cuota» formal; Kliff sabe que Zhethe dejó las guardias; Unkas más suave con Zorro. Nuevo en `plan_arcos.md` (S14): la prisionera del segundo capítulo será Ina, no Unkas. Pregunta 16 abierta (acusación de Kliff por su sala).
+- Reescrito Unkas III (segunda versión del jugador): nuevos hechos (Zhethe sin guardias, «cuota» de cosechas, castigo simbólico, sospecha sobre la caja que enfría, charla con Ina) y marcados en las notas de edición; sincronizadas la ficha de Unkas y `_meta_autor.md`.
+- Emblema de La Liga: la copa de oro representa a Galloux y la de esmeralda a Athil (CANON, 02_facciones.md). La crónica no lo menciona.
+- Emblema de La Liga sustituido: la balanza (propuesta descartada) pasa a ser dos copas, una de oro con rubíes y vino tinto y otra de esmeralda con zafiro y cadena de oro, según diseño del jugador. Significado de cada copa por definir.
+- Añadidos los emblemas de las tres potencias: Umbral (corona de boj con llama azul, del texto FUTURO), Bastión (torre en llamas con puño) y Liga (balanza de platillos desiguales; BORRADOR, propuesta pendiente de aprobación).
+
+- Campos nuevos en las Tres Potencias (crónica y `02_facciones.md`): lema, idioma (Lengua Corriente), comercio (ordinario, más conocimiento / favores / tributos) y escala militar. Para los demás pueblos: comercio «desconocido» y escala militar «inexistente a media».
+
+- Crónica de las naciones: se quita el nombre «Círculo de Driadea» (queda como META en la ficha); una avanzada de El Bastión contiene a Cuervo Negro; el cronista dice que El Umbral es su facción; La Liga comercia y provee recursos; El Bastión protege a cambio de tributos (eruditos, en el caso del Umbral). Reflejado en `02_facciones.md`.
+
+- Crónica de las naciones conocidas reordenada y reescrita según el jugador: Tres Potencias, pueblos (Primeros Hombres, Exiliados, Cuervo Negro, Ixthar, faunos), Los Señores en las Sombras como sección confidencial y consideraciones finales. Retcon RC-006 con la nueva orientación de las facciones.
+
+- Retcon RC-005: tabla de las Tres Potencias en `02_facciones.md` (capitales, líderes y gobiernos). Se corrigen los nombres «Athilus» y «Gallous» a los canónicos **Athil** y **Galloux**.
+
+- Crónica «(VDI) EU CLXX»: la sección I pasa a llamarse «Los Señores en las Sombras» con el texto revisado por el jugador (sin títulos reales ni voto de silencio); ajustadas las otras menciones del Imperio en la misma crónica y la ficha del Imperio en `02_facciones.md`. La crónica secreta de 5495 sigue diciendo «el Imperio» (pregunta 15).
+
+- Ajustes del jugador: las anomalías del juego se limitan a no-muertos y criaturas míticas (`08_bestiario.md`; el Ferroespanto queda descartado); «Los señores en las sombras» es un falso nombre que solo usa El Umbral para El Imperio (`02_facciones.md`, `_meta_autor.md`); Krastan Leonus lidera El Bastión y su capital es Ignarath (RC-004); la visión de Krastan, en `_futuro_wip/arco_5_y_la_grieta.md`. Primer invierno y secreto de los no-muertos: principio en META y textos en revisión (preguntas 14 y 15).
+- Pregunta 14 anterior resuelta como R57.
+- Posibilidad anotada: la entidad oscura podría manipular parcialmente a El Umbral eligiendo qué verdad revelar (no cerrada; `_futuro_wip/arco_5_y_la_grieta.md`).
+- Desenlace de la visión de Krastan (real aunque manipulada; muere decapitado tras La Grieta y las represalias imperiales) recogido como FUTURO en `_futuro_wip/arco_5_y_la_grieta.md`.
+
+## 2026-12-03
+
+- Ampliada la etapa previa a la ciudad (primeras semanas del 5500) en cronología y fichas de Kliff y Unkas, como BORRADOR según el jugador. Borrador de nota retrospectiva de Unkas aparte, en la carpeta del proyecto (sin archivar).
+- Retcon RC-003 aprobado por el jugador: las invasiones Ixthar comienzan mucho antes del 5500; la ficha de Unkas dice ahora que su pueblo huyó en otra dirección y ella se separó. La lengua de Kliff en el primer encuentro sigue abierta (pregunta 12).
+- Retcon RC-002 aprobado por el jugador: origen de Kliff en `_meta_autor.md` («Origen de Kliff»). Es META: no entra en fichas ni textos in-world. Se descarta que Kliff inventara a GAPA. Se evita llamar «Umbra» a la deidad oscura del Umbral.
+- Retcon RC-001 aprobado por el jugador: GAPA pasa de dios a **diosa primigenia** (ver `_registro_retcons.md`). Se escribe siempre «la diosa GAPA»; Gapaopolis y el nombre de la facción no cambian. Añadida la sección «Primigenios» a `06_mitologia.md`. Los ganchos propuestos (relación con el árbol de ánima, los Ixthar o la tormenta) siguen como `PROPUESTA` y no se han aplicado.
 
 ## 2026-11-15
 

@@ -46,6 +46,7 @@ Indicado por el jugador en el chat (6 de noviembre) o ya archivado. Estado `DECI
 | **S11** | El juego decide los embarazos y los bebés; la historia los absorbe cuando toque. | Siguen `APLAZADO`. El plan no los usa, pero deja huecos para cuando entren. Ver 6.3. |
 | **S12** | El «trato con el diablo» (El Imperio): **Kliff no lo acepta; el trato se impone.** No era una negociación, era un aviso. | Aclarado en el [arco 5](#52-arco-5--la-caída-del-tablero-título-provisional). |
 | **S13** | Pendiente de archivo del chat: Kliff escribirá cada vez menos en el diario, por paranoia (por si lo espían). Tarylla mantiene que el bosque oscuro, las sombras, la niebla y los monstruos son la amenaza principal. Zorro recluta ella misma a Krosswynd «para que la ayude en el huerto», lo que causa roce con Kliff por meter gente sin su permiso, aunque al final lo acepta. Unkas empieza a conspirar. Zhethe sigue con su labor y hace sonar la alarma ante una incursión de asaltantes. Yuld vuelve a visitar en el tercer invierno (Difebrero del 5502) y rechaza volver. | Son la espina dorsal del arco 3. |
+| **S14** | **La prisionera del segundo capítulo será Ina, no Unkas.** Motivos del jugador: encaja mejor con la personalidad de «abuela» de Ina, y con la gran indiferencia de Zhethe ante la prisionera, que no cuadra si fuera Unkas (con quien se besa en el Templo y con quien espera un hijo en la partida). | Donde el plan o los textos futuros hablen de Unkas prisionera, léase Ina. Quién la apresa, dónde y por qué: por definir. Unkas III ya muestra a Unkas hablando con Ina. |
 
 ---
 
@@ -254,7 +255,7 @@ Relaciones clave (todas `IDEA` salvo lo de la sección 1):
 | D5 | Kliff trata a Zhethe de forma distinta tras la alarma. | FLEXIBLE | D3 | Kliff, Zhethe | Diario de Kliff |
 | D6 | Intercambio de ganado entre colonia y rancho. | RESERVA | D1 | Zhethe, Yuld | Nota de Zhethe (primera voz) |
 
-**Huecos:** si la incursión llega antes o después de la conspiración (propongo antes, para que Unkas tenga algo que perder); si el Ferroespanto del juego se integra aquí o se deja fuera.
+**Huecos:** si la incursión llega antes o después de la conspiración (propongo antes, para que Unkas tenga algo que perder); el Ferroespanto del juego queda fuera: el jugador limita las anomalías a no-muertos y criaturas míticas.
 
 #### Hilo E · El nuevo templo, las nuevas casas y los túneles
 
@@ -410,7 +411,7 @@ Regla práctica para el plan: cuando un nacimiento ocurra en el juego, hace falt
 No es un trato: es un **aviso**. Kliff no acepta y se impone. El arco 5 lo refleja así.
 
 ### 6.5 El evento de La Liga y los emisarios
-`META` dice que El Umbral será «invitado a un evento organizado por La Liga» y se limitará a criticar a Kliff. El texto `FUTURO` de Zorro dice que los emisarios de las tres naciones visitan **Gapaopolis**. ¿Son el mismo evento (La Liga convoca a todos en Gapaopolis) o dos distintos? Y el «intercambio cultural» del 13º–14º de Septumbre de 5501 ¿cuenta ya como primer contacto con La Liga?
+`META` dice que El Umbral será «invitado a un evento organizado por La Liga» y se limitará a criticar a Kliff. El texto `FUTURO` de Zorro dice que los emisarios de las tres naciones visitan **Gapaopolis**. ¿Son el mismo evento (La Liga convoca a todos en Gapaopolis) o dos distintos? (El «intercambio cultural» de Septumbre del 5501 se eliminó: RC-007. El primer contacto con La Liga es Mattias, en Junligosto del 5502.)
 
 ### 6.6 Krosswynd: dos versiones
 `FUTURO` dice que Krosswynd se une a Gapaopolis «para ayudar» al volver Yuld. El jugador ha precisado que lo **recluta Zorro** para el huerto, y que Kliff acaba aceptándolo. Pueden convivir si Zorro lo encuentra o lo trae por el camino del rancho. Hace falta decidir dónde lo conoce, y promoverlo a canon (hoy no lo es). Ver **Q4**.

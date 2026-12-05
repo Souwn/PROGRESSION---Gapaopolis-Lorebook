@@ -24,14 +24,15 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **Rol:** Líder de la colonia.
 - **[CANON]** Primer habitante de Gapaopolis (ver el orden de llegada en [`00_cronologia.md`](00_cronologia.md#orden-de-llegada-a-gapaopolis)).
 - **Oficios:** Guerrero, constructor, artesano/fabricador. Hábil en casi todo. Es el segundo mejor cocinero de la colonia, muy por detrás de Unkas.
-- **Apariencia (según Unkas, BORRADOR):** alto, fuerte, pelo dorado y larga barba. Se describe a sí mismo como paria refugiado en una cueva mohosa antes de fundar Gapaopolis; habla de un dios, GAPA.
+- **Apariencia (según Unkas, BORRADOR):** alto, fuerte, pelo dorado y larga barba. Se describe a sí mismo como paria refugiado en una cueva mohosa antes de fundar Gapaopolis; habla de una diosa, GAPA.
 - **Apellido:** Paellus.
-- **[CANON]** Kliff **funda Gapaopolis**, la ciudad de GAPA, y venera a GAPA, un dios (ver [`06_mitologia.md`](06_mitologia.md)). Su facción también se llama GAPA (nombre sujeto a cambio; ver [`02_facciones.md`](02_facciones.md)).
+- **[CANON]** Kliff **funda Gapaopolis**, la ciudad de GAPA, y venera a GAPA, una diosa primigenia (ver [`06_mitologia.md`](06_mitologia.md)). Su facción también se llama GAPA (nombre sujeto a cambio; ver [`02_facciones.md`](02_facciones.md)).
 - **[CANON]** Tarylla actúa de forma abiertamente rara, pero Kliff no tiene sospechas claras: quizá solo piensa que es una «friki indecente».
 - **[BORRADOR]** Es culto, aunque puede cometer erratas al escribir. Niega la niebla ante Tarylla. Vio en persona las abominaciones de carne del primer invierno, pero no ha visto zombis y desconoce el alcance de las anomalías. No sabe nada del pasado de Zorro.
+- **[BORRADOR]** Sanó de forma inusualmente rápida de las heridas del oso y se puso a trabajar casi enseguida: cantería, serrería y fabricación. Improvisó una barricada, un segundo petate, una hoguera reforzada, un tendedero y un huerto junto al lago. Es un manitas, pero al principio no sabía cocinar ni distinguir un hongo curativo de uno tóxico. Daba por hecho que Unkas se unía a su refugio, aún inexistente.
 - Edad, motivaciones profundas, relaciones, trayectoria: Por definir.
 - **Vínculo con los fallecidos (BORRADOR, según el jugador):** Kliff convivió con [Kaelen](#kaelen), [Liry](#liry) y [Ozan](#ozan); verlos saqueados lo desestabiliza.
-- **Datos de los textos (BORRADOR, verano del 5502):** escribe cada vez menos y esconde lo que escribe por miedo a que lo espíen; alguien ha movido los muebles de su sala y sospecha que hay un enemigo en su hogar. Le impuso a Zorro un castigo por reclutar a Krosswynd sin permiso, aunque admite que demostró liderazgo y valora levantárselo. Interrogó a Krosswynd antes de aceptarlo. Ve a Zorro y Tarylla como el «músculo científico» de la ciudad.
+- **Datos de los textos (BORRADOR, verano del 5502):** escribe cada vez menos y esconde lo que escribe por miedo a que lo espíen; alguien ha movido los muebles de su sala y sospecha que hay un enemigo en su hogar. Le impuso a Zorro un castigo por reclutar a Krosswynd sin permiso, aunque admite que demostró liderazgo y empatía y valora levantárselo; incluso se plantea si es la persona indicada en quien confiar. Interrogó a Krosswynd antes de aceptarlo. Ve a Zorro y Tarylla como el «músculo científico» de la ciudad. Planea levantar casas pequeñas con Ina para resolver la falta de camas y el descontento con el barracón. Sale él mismo a explorar y a cazar y se pregunta si el aumento de bandidos se debe a que Zhethe los mantenía lejos. «Mi instinto no solía fallar…»
 - Documentos: [Diario de Kliff](04_personales/5501-00-00_diario_kliff_secuelas-del-invierno.md), [La sombra de la sospecha](04_personales/5502-01-01_diario_kliff_la-sombra-de-la-sospecha.md).
 
 ### Unkas
@@ -40,9 +41,10 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 - **Oficios:** Médica principal, cocinera, consejera del grupo. Es la mejor cocinera de la colonia, con mucha diferencia.
 - **Nombre completo (BORRADOR):** Unkas «de la tormenta». Creció en refugios de cuevas; fue forzada a salir; conoció a Kliff al salvarla este de un animal salvaje. Se unió «no por las razones más humildes»: fue una huida.
 - **[CANON]** Está totalmente desconcertada ante Kliff.
-- **[CANON]** Segunda en llegar a Gapaopolis. Es una **Exiliada**: procede de las montañas que los Ixthar tomaron en la invasión del 5500 (ver [`02_facciones.md`](02_facciones.md)), y se unió a Kliff huyendo de ella. Las cuevas donde creció son las que hoy controlan los Ixthar.
-- **[BORRADOR]** Se une a Kliff en el 5500, tras separarse de su grupo y viajar en dirección opuesta a la de Gapaopolis. No recuerda con exactitud lo que vio la noche del primer invierno.
-- **Datos de los textos (BORRADOR, verano del 5502):** recibió una carta de Uxnur con una oferta y la quemó. Está agotada y cada vez más recelosa de Kliff, a quien ve consumido por el poder; cree que Zhethe está sobreexigido, que Zorro fue temeraria con Krosswynd y que Tarylla holgazanea.
+- **[BORRADOR]** Cuando conoció a Kliff corría hacia una columna de humo y el oso casi la alcanza. Lo arrastró a una cueva con una hoguera y un petate, y se quedó por miedo al oso y para devolverle el favor. Crecida entre cuevas, conoce las setas: halló comestibles y medicinales. Vio sanar a Kliff de forma inusualmente rápida y supuso que «esto lo aprende la gente del exterior», pero notó que de setas no sabía nada.
+- **[CANON]** Segunda en llegar a Gapaopolis. Es una **Exiliada**: procede de las montañas que los Ixthar tomaron tras años de invasiones (ver [`02_facciones.md`](02_facciones.md)), y se unió a Kliff huyendo de ella. Las cuevas donde creció son las que hoy controlan los Ixthar.
+- **[BORRADOR]** Se une a Kliff en el 5500, tras separarse de su pueblo, que huyó en otra dirección, y vagar sola hasta dar con él. No recuerda con exactitud lo que vio la noche del primer invierno.
+- **Datos de los textos (BORRADOR, verano del 5502):** recibió una carta de Uxnur con una oferta y la quemó. Está agotada y cada vez más recelosa de Kliff, a quien ve consumido por el poder; cree que Zhethe está sobreexigido por Kliff, que Zorro fue temeraria con Krosswynd y que Tarylla holgazanea, aunque sospecha con razón que oculta algo sobre la caja que enfría. Ha hablado de todo ello con Ina.
 - Documentos: [Historia de Unkas](04_personales/5501-00-00_nota_unkas_historia-de-unkas.md), [Unkas II](04_personales/5501-00-00_nota_unkas_unkas-ii.md), [Unkas III](04_personales/5502-02-00_nota_unkas_unkas-iii.md).
 - Edad, motivaciones profundas, relaciones, trayectoria: Por definir.
 
@@ -139,10 +141,11 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 ## Recién llegados
 
 ### Lexington
-- **Situación:** Recién llegado · Se une el 11º de Septumbre del 5501: «experimentado minero obsesionado con las rocas» (BORRADOR). Por ahora es un minero sin lore más definido; su origen está por definir.
+- **Situación:** Recién llegado · Se une el 11º de Septumbre del 5501: «experimentado minero obsesionado con las rocas» (BORRADOR). Por ahora es un minero sin lore más definido; su origen está por definir. Dice haber oído hablar de La Liga, sin contacto directo, y opina que tener aliados es importante.
 
 ### Krosswynd
 - **Estado de la ficha:** BORRADOR · **Situación:** Recién llegado (primer tercio de Junligosto del 5502).
+- **Trato con La Liga (BORRADOR):** de vez en cuando comerció hierbas y cultivos con La Liga a cambio de recursos básicos; los califica de amables.
 - **Rol:** Granjero errante, humano; según Zorro es un nómada, un hombre alto, fornido y moreno, experto en bayas y tímido. Sabe lo que es un tomate.
 - **Llegada (BORRADOR):** Zorro lo vio desde la muralla, lo evaluó y lo dejó entrar al ver bandidos acechando fuera. Kliff lo sometió a un interrogatorio y pasó sus filtros; Zorro lo describe como apto y sano, ni maníaco ni bandido. Unkas desconfía de él (no sabe que Kliff lo evaluó).
 - Origen y trayectoria previa: Por definir.
@@ -154,11 +157,16 @@ Los secretos y las intenciones del autor no están aquí sino en [`_meta_autor.m
 
 ### Mattias Burwils
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, de La Liga del Valor.
-- Representante del campamento de comerciantes de La Liga cercano a Gapaopolis. Avisó de la situación a su dirigente, «Athil El Generoso» (Diario de Kliff 2, segundo tercio de Junligosto del 5502).
+- Explorador y comerciante de La Liga, representante del campamento cercano a Gapaopolis. Sorprendió a Kliff cuando este exploraba, ordenó bajar las armas, le preguntó si hablaba su idioma y lo invitó a comer carne y «maíz» (planta del lejano oeste). Busca rutas comerciales. Pidió refuerzos a un asentamiento de La Liga, a «7 lunas» (Diario de Kliff 2, Junligosto del 5502).
 
 ### Athil «El Generoso»
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, uno de los dos líderes de La Liga (ver [`02_facciones.md`](02_facciones.md#la-liga)).
-- Kliff solo conoce su nombre y su apodo de oídas, por Mattias Burwils.
+- Kliff aún no lo menciona en ningún texto. El diario anterior citaba su nombre y su apodo por Mattias; se retiró en la revisión del 5 de diciembre.
+
+### Krastan Leonus
+- **Estado de la ficha:** CANON (fijado por el jugador) · **Situación:** Externo, líder supremo de El Bastión (ver [`02_facciones.md`](02_facciones.md#el-bastión)).
+- Alto, de pelo y barba completamente negros. Viste una armadura negra de cuerpo completo con el escudo del Bastión grabado. Es hábil con cualquier arma de la época, pero fanático del mandoble.
+- Gapaopolis aún no lo conoce.
 
 ### Uxnur
 - **Estado de la ficha:** BORRADOR · **Situación:** Externo, líder actual de Los Exiliados (ver [`02_facciones.md`](02_facciones.md)).

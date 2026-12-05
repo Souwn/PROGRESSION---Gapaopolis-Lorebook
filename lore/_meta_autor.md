@@ -16,12 +16,26 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 
 ## Kliff
 
-- **[META]** Procede de un origen desconocido. Tiene habilidades que nadie más posee: «aprendizaje rápido» en prácticamente todo y uso natural de magia (psycasts). Es técnicamente **inmortal**. Él **desconoce todo esto**.
+- **[META]** Su origen se detalla en «Origen de Kliff» (más abajo). Tiene habilidades que nadie más posee: «aprendizaje rápido» en prácticamente todo y uso natural de magia (psycasts). Es técnicamente **inmortal**. Él **desconoce todo esto**.
 - **[META]** Intenta mantener el orden y la moral. Es la clase de persona que diría «Si no lo ves, no existe»; de ahí que niegue la niebla y las anomalías.
 - **[META]** Es culto, pero puede cometer erratas al escribir. Las erratas del resto de personajes (salvo Yuld) son, probablemente, errores y no rasgo de voz.
 - **[META]** No sabe nada del pasado de Zorro y probablemente no se ha parado a pensarlo.
 - **[META]** Kliff fue «tocado por GAPA» en su viaje (el de El viaje de Kliff, donde obtiene poderes eléctricos; ver [`_futuro_wip/`](_futuro_wip/arco_5_y_la_grieta.md)). El jugador conoce ese relato; los textos archivados aún no lo cubren.
-- **[META/PENDIENTE]** Si Kliff **inventó a GAPA**: «un misterio (o quizás Kliff inventó a GAPA…)». Se deja abierto.
+- **[META]** Resuelto: Kliff **no** inventó a GAPA. Ella existe y es quien lo trae de vuelta (ver «Origen de Kliff»).
+
+### Origen de Kliff
+
+- **[META]** Kliff perteneció a una **civilización antigua**, casi tan vieja como El Imperio y más joven que los Ixthar y los elfos del bosque. Un **mal desconocido** la destruyó y murieron todos. GAPA, la diosa primigenia, **revivió a Kliff y a otros habitantes (N, por definir)** y les borró la memoria, con un único encargo grabado en la esencia: fundar una ciudad que haga frente a ese mal.
+- **[META]** Desde entonces ha vivido **vidas sucesivas**, no un bucle: funda civilizaciones, las ve caer, muere (de vejez, guerra o accidente) y GAPA lo devuelve tras un tiempo. Su nombre ha variado a lo largo de las eras; **su apellido, Paellus, no**. No hay cuenta de ciclos ni de intentos.
+- **[META]** **Amnesia parcial:** conserva oficio y habilidades (de ahí el «aprendizaje rápido» y los psycasts), el apellido, la lengua del lugar y sueños de ruinas, pero no su biografía. El «sueño divino» no es una revelación única sino lo que sueña cada vez que despierta. El mismo despertar sin dudas ni preguntas es parte del patrón: reconoce el terreno con total normalidad.
+- **[META]** **GAPA no dirige un plan maestro.** Su poder es limitado y suele bastar solo con devolverlo a la vida. Cada resurrección la debilita, y por eso el mundo la olvidó. Los hechos recientes del mundo (cosas que han hecho los elfos) han agudizado la conexión entre este mundo y el «divino», lo que ha permitido, entre otras cosas, que **El Umbral contacte con una deidad oscura**. Esa deidad se deja **sin nombre**; no usar «Umbra».
+- **[META]** El **mal antiguo** sigue **por definir**. Si hace falta una pista, el vínculo más sólido es con los Ixthar y el Enjambre de Sorne, más antiguos que su civilización.
+- **[META]** **Oficios que conserva:** los de un constructor, un artesano y un guerrero (cantería, serrería, fabricación, combate). No conserva cocina ni conocimiento de plantas y hongos. Esos los aprende rápido, sobre todo de Unkas. Sana de forma inusualmente rápida tras cada resurrección; Unkas lo atribuye a «cosas del exterior».
+- **[META]** **La cueva mohosa** donde despierta es el lugar donde GAPA lo devuelve. La hoguera y el petate que Unkas encuentra los hizo el propio Kliff, sin ningún misticismo; Gapaopolis nace allí. Pueden quedar huellas de otros Kliff.
+- **[META]** **El apellido es la pista.** Los archivos imperiales registran el apellido Paellus a lo largo de los siglos: por eso El Imperio conoce a Kliff mejor de lo esperable, sin haberlo creado. **[META/PENDIENTE]** La misión de Tarylla podría ser comprobar «un nuevo Paellus»; no está cerrado.
+- **[META]** **Uso en partida:** si Kliff muere en la partida, queda explicado como una nueva resurrección de GAPA.
+- **[META]** Su **primera aparición en esta era** (principios del 5500): despierta recién revivido, casi desnudo, y no cuestiona nada. Al salvar a Unkas del oso se comunica en la lengua de ella, que en teoría no ha hablado nunca, y responde sin vacilar «Soy Kliff, y voy a fundar una civilización», antes de desplomarse por las heridas. Eso lleva a que Unkas lo cuide. Contraste con el canon en `_preguntas_abiertas.md` (pendiente 12). El desarrollo de las primeras semanas está en `00_cronologia.md` (BORRADOR).
+- **[META]** Cómo lo ven los demás: Unkas, como un profeta delirante que le salvó la vida; el propio Kliff, como un paria que vive en una cueva mohosa.
 
 ## Tarylla
 
@@ -30,7 +44,7 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 - **[META]** El gran trozo de obsidiana afilada que regala a Zorro (verano del 5502) es un **gesto de amistad**, sin trama detrás; Zorro no lo entiende («por alguna razón»).
 - **[META]** Tarylla no sufre un trastorno de identidad múltiple. Sufre **amnesia**, tiene una **personalidad reconstruida de cero** (no es la original) y una **ligera manipulación mental** por lo que se le metió dentro en el bosque. Su lealtad actual es hacia Gapaopolis, «quizás no de la forma más sensata».
 - **[META]** Tiene una crisis de identidad aún sin explicar, ligada a su pasado (El Imperio «y algo más»). Esa presión latente la hace perder la cabeza por momentos.
-- **[META]** El invierno del 5500 la dejó profundamente traumatizada. Lo expresa queriendo llevar la voz sobre la amenaza, algo que Kliff no hace. Investiga las anomalías (en su mayoría procedentes del DLC *Anomaly*) para defender el refugio.
+- **[META]** El invierno del 5500 la dejó profundamente traumatizada. Lo expresa queriendo llevar la voz sobre la amenaza, algo que Kliff no hace. Investiga lo sobrenatural (no-muertos y criaturas míticas del entorno) para defender el refugio.
 - **[META]** Sus investigaciones a veces coinciden sin planearlo con las necesidades de la colonia. Ejemplo: **la caja que enfría** funciona con el esqueleto sombrío, no directamente, sino con un **polvo hecho con sus huesos**. Tarylla insiste en que son «hongos mágicos con sal»; Zorro no sabe qué hizo, pero funciona.
 - **[META]** La «infusión de hongos raros de las tierras sombrías» es **una excusa** de Tarylla; no existe tal cosa.
 - **[META]** Tarylla es **mayor** que Zorro (que tiene 20 años). Su nombre original está clasificado (ver arriba).
@@ -56,7 +70,7 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 ## Unkas (verano del 5502)
 
 - **[META]** Unkas recibió una carta de **Uxnur**, líder actual de Los Exiliados, con una oferta; la quemó. El contenido de la carta es desconocido incluso para el autor por ahora. Es un guiño intencionado al paralelo con la carta perdida de Yuld.
-- **[META]** En «Unkas III» proyecta su visión: atribuye el miedo de Zhethe al sobreesfuerzo que le exige Kliff (Zhethe no miente); cree que Zorro fue temeraria e ignora que Kliff evaluó a Krosswynd; descarga su ira contra Tarylla creyendo que holgazanea (los hongos son solo la excusa de Tarylla, que no tiene relación con ellos; Unkas lo ignora); no tiene quejas contra Ina; sabe poco de las anomalías.
+- **[META]** En «Unkas III» proyecta su visión: atribuye el miedo de Zhethe al sobreesfuerzo que le exige Kliff (Zhethe no miente); cree que Zorro fue temeraria e ignora que Kliff evaluó a Krosswynd; descarga su ira contra Tarylla creyendo que holgazanea (los hongos son solo la excusa de Tarylla, que no tiene relación con ellos; Unkas lo ignora), pero acierta al dudar de que un hongo enfríe nada: como Exiliada, entiende de hongos y detecta que miente; no tiene quejas contra Ina; sabe poco de las anomalías.
 - **[META]** Las líneas en las que Unkas dice que debería quemar la nota («Meta») no las deja por escrito: no dejaría pruebas de haber destruido pruebas.
 
 ## Yuld
@@ -81,7 +95,9 @@ Información que el jugador ha dado **fuera del mundo**: motivaciones, secretos 
 - **[META]** El Umbral será el enemigo final de esta era y su caída cambiará las reglas del mundo para siempre.
 - **[META]** El Umbral será invitado a un evento organizado por La Liga. Se limitará a criticar una civilización tan precaria: Kliff le parecerá poco más que un neandertal, menos musculoso y con la cultura mínima para mantener una conversación.
 - **[META]** La Liga será la primera en establecer contacto con Gapaopolis y la guiará un poco de la mano en su expansión social y en el conocimiento de otras culturas. Tiene planes comerciales a futuro con la colonia.
-- **[META]** El Bastión juzgará a Gapaopolis una civilización débil: le ofrecerá «paz» gratuita por el momento, le instará (obligará) a reforzar sus filas e impondrá algo de su voluntad. A mitad de la historia involucrará a Gapa en sus asuntos y, en el arco final, se aliará con El Umbral. Eventualmente chocará con El Imperio por roces culturales.
+- **[META]** **Primer invierno y secreto:** la mayoría de los habitantes no debe conocer de verdad a los no-muertos; sería raro que Unkas, Ina u otros los conocieran y estuvieran tan tranquilos. Los hechos del invierno del 5500 deben dejar solo recuerdos vagos para la mayoría, con la peste y la fiebre como explicación. Los textos que lo contradicen están en revisión (pregunta 14, aparcada).
+- **[META]** «Los señores en las sombras» es un **falso nombre**: lo usa El Umbral por desconocimiento, igual que los soldados de X-COM ponen apodos como «hombre delgado» a los alienígenas, que tienen nombres propios. El Imperio no se reconoce con él. No es relevante todavía.
+- **[META]** El Bastión juzgará a Gapaopolis una civilización débil: le ofrecerá «paz» gratuita por el momento, le instará (obligará) a reforzar sus filas e impondrá algo de su voluntad. A mitad de la historia involucrará a Gapa en sus asuntos y, en el arco final, se aliará con El Umbral. El motivo: El Umbral muestra a su líder, Krastan Leonus, una visión del futuro en la que El Imperio destruye El Bastión, y comparte la sospecha de que «los señores en las sombras» despertaron a los Ixthar. **[META/PENDIENTE]** El Umbral podría estar parcialmente manipulado por la entidad oscura con la que contactó, que no miente y solo elige qué verdad revelar. La visión está manipulada, pero es real: Krastan acaba muriendo decapitado como en ella (ver [`_futuro_wip/arco_5_y_la_grieta.md`](_futuro_wip/arco_5_y_la_grieta.md)). Eventualmente chocará con El Imperio por roces culturales.
 - **[META]** Zorro será la primera en enfrentarse a Kliff.
 - **[META]** Alguien encontró la carta de Yuld y se deshizo de ella. No se dice quién ni cómo.
 - **[META]** Unkas no planea marcharse: planea quedarse. Lo que trama exactamente está por definir.
